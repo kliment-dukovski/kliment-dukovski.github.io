@@ -1,64 +1,64 @@
 {
-  "checked_at": "2026-12-10",
+  "checked_at": "2026-12-11",
   "jito_sol": {
-    "apy": 5.4,
+    "apy": 5.02,
     "source": "Jito Stake Pool API",
     "source_url": "https://kobe.mainnet.jito.network/api/v1/stake_pool_stats",
     "stale": false,
-    "updated_at": "2026-12-10T19:51:40Z"
+    "updated_at": "2026-12-11T21:41:50Z"
   },
   "jlp": {
     "apy": 37.83,
     "source": "Jupiter Lend",
     "source_url": "https://api.jup.ag/lend/v1/borrow/vaults",
     "stale": false,
-    "updated_at": "2026-12-10T20:54:06.000+00:00"
+    "updated_at": "2026-12-11T21:57:06.000+00:00"
   },
   "juiced": {
-    "apy": 4.43,
-    "base_apy": 4.18,
-    "rewards_apy": 0.25,
+    "apy": 4.4,
+    "base_apy": 4.16,
+    "rewards_apy": 0.24,
     "source": "Jupiter Earn",
     "source_url": "https://api.jup.ag/lend/v1/earn/tokens",
     "stale": false,
-    "updated_at": "2026-12-10T20:54:06.000+00:00"
+    "updated_at": "2026-12-11T21:57:06.000+00:00"
   },
   "juiced_usdt": {
     "assumed_leverage": 9,
-    "borrow_apy": 7.16,
+    "borrow_apy": 6.6,
     "method": "(JUICED APY \u00d7 9) \u2212 (USDT borrow APY \u00d7 8); excludes transaction costs",
-    "net_apy": -17.41,
+    "net_apy": -13.2,
     "source": "Jupiter Lend",
     "source_url": "https://api.jup.ag/lend/v1/borrow/vaults",
     "stale": false,
-    "underlying_apy": 4.43,
-    "updated_at": "2026-12-10T20:54:06.000+00:00"
+    "underlying_apy": 4.4,
+    "updated_at": "2026-12-11T21:57:06.000+00:00"
   },
   "jupiter_jlp_usdc": {
-    "borrow_apy": 4.36,
+    "borrow_apy": 4.29,
     "liquidation_threshold_pct": 90.0,
     "source": "Jupiter Lend",
     "source_url": "https://api.jup.ag/lend/v1/borrow/vaults",
     "stale": false,
-    "updated_at": "2026-12-10T20:54:06.000+00:00"
+    "updated_at": "2026-12-11T21:57:06.000+00:00"
   },
   "kamino_jlp_usdc": {
-    "borrow_apy": 4.87,
+    "borrow_apy": 4.09,
     "source": "Kamino JLP Market API",
     "source_url": "https://api.kamino.finance/kamino-market/DxXdAyU3kCjnyggvHmY5nAwg5cRbbmdyX3npfDMjjMek/reserves/metrics",
     "stale": false,
-    "updated_at": "2026-12-10T20:55:14Z"
+    "updated_at": "2026-12-11T21:59:40Z"
   },
-  "last_changed_at": "2026-12-10",
+  "last_changed_at": "2026-12-11",
   "native_sol_staking": {
     "assumed_validator_commission_pct": 10,
-    "gross_apy": 5.44,
+    "gross_apy": 5.46,
     "method": "Estimated from validator inflation, total SOL supply, and active delegated stake",
-    "net_10pct_apy": 4.89,
+    "net_10pct_apy": 4.91,
     "source": "Solana mainnet JSON-RPC",
     "source_url": "https://solana.com/docs/rpc",
     "stale": false,
-    "updated_at": "2026-12-10T20:55:14Z"
+    "updated_at": "2026-12-11T21:59:40Z"
   },
   "stale": false
 }
