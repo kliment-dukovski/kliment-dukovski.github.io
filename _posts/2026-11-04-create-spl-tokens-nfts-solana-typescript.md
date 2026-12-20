@@ -9,7 +9,8 @@ content_type: Technical Writing
 publication: Kliment Dukovski
 slug: create-spl-tokens-nfts-solana-typescript
 permalink: /articles/create-spl-tokens-nfts-solana-typescript/
-featured: false
+featured: true
+portfolio_order: 3
 tags:
 - Solana programming
 - Technical writing
