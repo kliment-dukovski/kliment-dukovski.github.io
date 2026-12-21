@@ -1,0 +1,288 @@
+<nav class="article-contents-sidebar" aria-label="Contents" hidden>
+  <strong class="article-contents-label">Contents</strong>
+  <ol></ol>
+</nav>
+<button type="button" class="article-contents-trigger" aria-haspopup="dialog"
+        aria-controls="article-contents-dialog" hidden>Contents</button>
+<dialog id="article-contents-dialog" class="article-contents-dialog"
+        aria-labelledby="article-contents-heading">
+  <div class="article-contents-dialog-header">
+    <strong id="article-contents-heading">Contents</strong>
+    <form method="dialog"><button type="submit" autofocus>Close</button></form>
+  </div>
+  <nav aria-label="Article sections"><ol></ol></nav>
+</dialog>
+
+<style>
+  .article-contents-sidebar[hidden],
+  .article-contents-trigger[hidden],
+  .article-contents-dialog:not([open]) {
+    display: none;
+  }
+
+  .article-contents-sidebar,
+  .article-contents-dialog {
+    border: 1px solid var(--line, #cbdbe4);
+    border-radius: 4px;
+    background: #f6fbff;
+    color: var(--ink, #101d2c);
+  }
+
+  .article-contents-sidebar .article-contents-label {
+    display: block;
+    padding: 0.85rem 0.75rem;
+    font-size: 0.875rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .article-content .article-contents-sidebar ol,
+  .article-content .article-contents-dialog ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .article-content .article-contents-sidebar li,
+  .article-content .article-contents-dialog li {
+    margin: 0;
+  }
+
+  .article-content .article-contents-sidebar a,
+  .article-content .article-contents-dialog a {
+    display: block;
+    border-inline-start: 3px solid transparent;
+    padding: 0.55rem 0.75rem;
+    color: var(--accent-deep, #194d6a);
+    font-size: 0.95rem;
+    line-height: 1.35;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+  }
+
+  .article-content a[aria-current="location"].article-contents-link {
+    border-inline-start-color: #13877d;
+    background: #e2f2f3;
+    color: var(--ink, #101d2c);
+    font-weight: 700;
+  }
+
+  .article-reading-body {
+    min-width: 0;
+  }
+
+  .article-reading-body h2[id] {
+    scroll-margin-top: 112px;
+  }
+
+  .article-contents-trigger,
+  .article-contents-dialog button {
+    border: 1px solid var(--line, #cbdbe4);
+    border-radius: 6px;
+    padding: 0.55rem 0.9rem;
+    min-height: 44px;
+    background: #f6fbff;
+    color: var(--ink, #101d2c);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .article-contents-trigger {
+    position: fixed;
+    z-index: 20;
+    inset-inline-end: max(16px, env(safe-area-inset-right));
+    bottom: max(16px, env(safe-area-inset-bottom));
+    box-shadow: 0 3px 16px #10233524;
+  }
+
+  .article-contents-dialog {
+    position: fixed;
+    inset: auto 0 0;
+    box-sizing: border-box;
+    width: min(100%, 36rem);
+    max-width: 100%;
+    max-height: 76vh;
+    max-height: 76dvh;
+    margin: 0 auto;
+    padding: 0 1rem max(1rem, env(safe-area-inset-bottom));
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+
+  .article-contents-dialog::backdrop {
+    background: #10233580;
+  }
+
+  .article-contents-dialog-header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 0.7rem;
+    background: #f6fbff;
+  }
+
+  @media (min-width: 981px) {
+    .article-content.article-contents-wide {
+      max-width: 1180px;
+    }
+
+    .article-contents-wide .article-reading-layout {
+      display: grid;
+      grid-template-columns: minmax(210px, 250px) minmax(0, 760px);
+      gap: clamp(2rem, 5vw, 5rem);
+      align-items: start;
+      justify-content: center;
+    }
+
+    .article-contents-sidebar {
+      position: sticky;
+      top: 104px;
+      max-height: calc(100vh - 120px);
+      overflow: auto;
+      overscroll-behavior: contain;
+    }
+
+    .article-content .article-contents-inline {
+      display: none;
+    }
+
+    .article-contents-trigger {
+      display: none;
+    }
+  }
+
+  @media (max-width: 980px) {
+    .article-contents-sidebar {
+      display: none;
+    }
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const layout = document.querySelector('.article-reading-layout');
+    if (!layout) return;
+
+    const body = layout.querySelector('.article-reading-body');
+    const sidebar = layout.querySelector('.article-contents-sidebar');
+    const trigger = layout.querySelector('.article-contents-trigger');
+    const drawer = layout.querySelector('.article-contents-dialog');
+    const desktop = window.matchMedia('(min-width: 981px)');
+    const supportsDrawer = typeof drawer.showModal === 'function';
+    const solanaToc = body.querySelector('[data-guide-toc]');
+    const inlineToc = solanaToc || body.querySelector('.article-toc');
+
+    const headings = [...body.querySelectorAll('h2[id]')]
+      .filter(heading => !heading.closest('nav, aside'));
+    const targets = new Map(
+      [...body.querySelectorAll('h2[id], h3[id], h4[id]')]
+        .map(heading => ['#' + encodeURIComponent(heading.id), heading])
+    );
+    const existingItems = [...(inlineToc?.querySelectorAll('a[href^="#"]') || [])]
+      .map(link => ({
+        target: targets.get(link.hash),
+        label: link.textContent.trim()
+      }))
+      .filter(item => item.target && item.label);
+    const items = existingItems.length ? existingItems : headings.map(target => ({
+      target,
+      label: target.textContent.trim()
+    }));
+    if (!items.length) return;
+
+    const linkGroups = [];
+    function addLinks(list) {
+      const links = items.map(({ target, label }) => {
+        const link = document.createElement('a');
+        link.className = 'article-contents-link';
+        link.href = '#' + encodeURIComponent(target.id);
+        link.textContent = label;
+        const item = document.createElement('li');
+        item.append(link);
+        list.append(item);
+        return link;
+      });
+      linkGroups.push(links);
+      return links;
+    }
+
+    if (!solanaToc) {
+      addLinks(sidebar.querySelector('ol'));
+      sidebar.hidden = false;
+      layout.closest('.article-content').classList.add('article-contents-wide');
+      if (existingItems.length) inlineToc.classList.add('article-contents-inline');
+    }
+
+    if (supportsDrawer) {
+      addLinks(drawer.querySelector('ol')).forEach((link, index) => {
+        link.addEventListener('click', () => {
+          drawer.close();
+          const target = items[index].target;
+          target.setAttribute('tabindex', '-1');
+          requestAnimationFrame(() => target.focus({ preventScroll: true }));
+        });
+      });
+      trigger.addEventListener('click', () => drawer.showModal());
+    }
+
+    let lastY = Math.max(0, window.scrollY);
+    let directionStart = lastY;
+    let direction = 0;
+    let hideButton = false;
+    let current = -2;
+    let pending = false;
+
+    function refresh() {
+      pending = false;
+      const y = Math.max(0, window.scrollY);
+      const nextDirection = Math.sign(y - lastY);
+      if (nextDirection && nextDirection !== direction) {
+        direction = nextDirection;
+        directionStart = lastY;
+      }
+      if (y < 120 || (direction < 0 && directionStart - y >= 20)) {
+        hideButton = false;
+      } else if (direction > 0 && y - directionStart >= 24) {
+        hideButton = true;
+      }
+      lastY = y;
+
+      const articleInView = layout.getBoundingClientRect().bottom > 60;
+      const focused = document.activeElement === trigger;
+      trigger.hidden = !supportsDrawer || desktop.matches ||
+        ((!articleInView || hideButton) && !drawer.open && !focused);
+
+      let next = -1;
+      items.forEach(({ target }, index) => {
+        if (target.getBoundingClientRect().top <= 120) next = index;
+      });
+      if (current !== next) {
+        linkGroups.forEach(links => {
+          links[current]?.removeAttribute('aria-current');
+          links[next]?.setAttribute('aria-current', 'location');
+        });
+        current = next;
+      }
+    }
+
+    function scheduleRefresh() {
+      if (pending) return;
+      pending = true;
+      requestAnimationFrame(refresh);
+    }
+
+    window.addEventListener('scroll', scheduleRefresh, { passive: true });
+    window.addEventListener('resize', scheduleRefresh);
+    trigger.addEventListener('blur', scheduleRefresh);
+    drawer.addEventListener('close', scheduleRefresh);
+    desktop.addEventListener('change', () => {
+      if (desktop.matches && drawer.open) drawer.close();
+      scheduleRefresh();
+    });
+    refresh();
+  });
+</script>
