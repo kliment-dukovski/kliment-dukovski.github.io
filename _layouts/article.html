@@ -164,7 +164,12 @@
       {% endif %}
 
       <div class="article-content container">
-        {{ content }}
+        <div class="article-reading-layout">
+  {% include article-navigation.html %}
+  <div class="article-reading-body">
+    {{ content }}
+  </div>
+</div>
 
         {% include author-box.html %}
       </div>
