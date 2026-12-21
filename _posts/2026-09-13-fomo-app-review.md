@@ -1,7 +1,7 @@
 ---
 layout: article
-title: "Fomo App Review 2026: Are Only 5% of Fomo Traders Profitable?"
-seo_title: "Fomo App Review 2026: Fees, Risks & Profit Data"
+title: "Fomo App Review 2026: Fees, Risks & On-Chain Data"
+seo_title: "Fomo App Review 2026: Fees, Risks & On-Chain Data"
 date: 2026-09-13
 last_modified_at: 2026-10-17
 toc: true
@@ -17,8 +17,8 @@ tags:
   - Dune Analytics
   - Solana
 publication: "Kliment Dukovski"
-summary: "I deposited about $20 into Fomo and audited a 90-day Dune query covering 476,627 Solana wallets. Here are the fees, risks, and results."
-description: "I deposited about $20 into Fomo and audited a 90-day Dune query covering 476,627 Solana wallets. Here are the fees, risks, and results."
+summary: "I deposited about $20 to test Fomo and examined the Dune query behind the claim that only 5% of traders make money. Here’s what Fomo charges and what the data can tell us."
+description: "I deposited about $20 to test Fomo and examined the Dune query behind the claim that only 5% of traders make money. Here’s what Fomo charges and what the data can tell us."
 image: "/assets/images/fomo-app-review/fomo-app-review-featured.webp"
 image_alt: "Fomo app logo with an astronaut above Earth and the text where traders become legends"
 image_caption: "Fomo trading app | fomo"
@@ -48,6 +48,8 @@ citations:
   - "https://defillama.com/protocol/fomo"
   - "https://rhtrenches.com/"
   - "https://gmgn.ai/trend"
+  - "https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo"
+  - "https://help.fomo.family/en/articles/14434429-withdrawing-to-your-bank-account"
 faq:
   - question: "What is the Fomo app?"
     answer: "Fomo is a non-custodial social trading app. It combines token swaps with a live feed, trader profiles, leaderboards, follow alerts, and more. In addition to spot trading meme coins and blue-chips, Fomo has integrated perpetual futures using Hyperliquid’s infrastructure."
@@ -56,7 +58,7 @@ faq:
   - question: "Is the Fomo app safe?"
     answer: "No crypto trading app is completely safe. Fomo uses a non-custodial Privy wallet and provides token warnings, but users remain responsible for wallet access and trade decisions."
   - question: "Why did my token lose value immediately after I bought it?"
-    answer: "The displayed value can fall immediately due to the app fee, liquidity-pool fees, token rent, priority costs, price impact, slippage, or market movement. On very small trades, this can eat a huge chunk of the tokens."
+    answer: "Trading fees, price impact, slippage, and market movement can all reduce the value you see after a trade. Fomo covers gas, priority fees, and token-account rent on Solana. Other networks can charge a separate network fee."
   - question: "What is the minimum trade or sell amount on Fomo?"
     answer: "In my test, I couldn’t sell a position after it dropped below $2."
   - question: "Does Fomo support Apple Pay, Google Pay, and bank cards?"
@@ -71,26 +73,26 @@ faq:
 
 <div class="fomo-review" markdown="1">
 
-Fomo is one of the easiest apps I have used to see how crypto traders are positioning and then buy the same tokens in my account.
+Fomo is one of the easiest apps I've used to see how crypto traders are positioning and then buy the same tokens in my account.
 
 I initially funded the app with \$5, then transferred roughly \$20 total to test how deposits work and how orders are handled, including fees and slippage. I followed several KOLs, opened a few small positions, and watched the leaderboard change as different meme coins pumped or dumped.
 
-The app itself is fast, polished, and incredibly useful for discovering tokens if you know who to follow. The social feed helps with that, showing real-time buys and sells, as well as comments called “thesis” left by traders.
+The app itself is fast, polished, and incredibly useful for discovering tokens if you know who to follow. The social feed helps with that, showing real-time buys and sells, as well as comments called “thesis
 
-You can also search for a token by its contract address, and you can see token warnings, which can help you spot obvious issues like unlocked liquidity or bundled supply.
+You can also search for a token by its contract address and see token warnings, which can help you spot obvious issues like unlocked liquidity or bundled supply.
 
-However, as with trading on any other platform, it all comes down to which tokens you’re buying. If you’re simply following what others are buying, you’ll likely burn your account.
+However, as with trading on any other platform, it all comes down to which tokens you’re buying. If you’re simply following what others are buying, you’ll likely burn your account. Moreover, the app's fees vary and can depend on trade size and the route for Solana tokens, which eat into your potential profit as soon as you open a trade.
 
 I bought a few tokens I saw KOLs buying, and a few days later those positions were down 99%. Other positions, like PONS and STONK, did much better, but those had actual products and buyback flywheels backing them. To be profitable, you need more analysis than blindly copying others.
 
-Another question I had was whether other Fomo traders were profitable. A viral X post from @FoxyhitsW claimed that only about 5% of 429,000 traders were in profit. I found the public Dune query behind the claim, forked it, and reran it.
+Another question I had was whether other Fomo traders were profitable. A viral X post from @FoxyhitsW claimed that only about 5% of 429,000 traders were in profit. I examined the public Dune query behind that claim.
 
-<blockquote class="twitter-tweet" data-dnt="true" align="center"><p lang="en" dir="ltr">dark truth about trading no one tells you:<br><br>&gt; out of 429k traders on fomo, 24k traders (5%) are in profit<br>&gt; only 500 traders have made more than $1k ever<br>&gt; majority have just profited $100 or less<br>&gt; and 95% of the traders are in a loss<br><br>youre trying to compete for that 1% spot… <a href="https://t.co/MY6spYV9iZ">pic.twitter.com/MY6spYV9iZ</a></p>&mdash; Foxy (@FoxyhitsW) <a href="https://x.com/FoxyhitsW/status/2094307323162525977?ref_src=twsrc%5Etfw">August 31, 2026</a></blockquote>
+<blockquote class="twitter-tweet" data-dnt="true" align="center"><p lang="en" dir="ltr">dark truth about trading no one tells you:<br><br>&gt; out of 429k traders on fomo, 24k traders (5%) are in profit<br>&gt; only 500 traders have made more than $1k ever<br>&gt; majority trader have just profited $100 or less<br>&gt; and 95% of the traders are in a loss<br><br>youre trying to compete for that 1% spot… <a href="https://t.co/MY6spYV9iZ">pic.twitter.com/MY6spYV9iZ</a></p>&mdash; Foxy (@FoxyhitsW) <a href="https://x.com/FoxyhitsW/status/2094307323162525977?ref_src=twsrc%5Etfw">August 31, 2026</a></blockquote>
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
 
 
-My September 2 run classified 27,130 of 476,627 wallets, or 5.69%, as net positive. That does not mean 94.31% of Fomo users lost money. The query measures 90-day net SOL and stablecoin cash flow on Solana, not full realized and unrealized PnL. I later found another issue: the address sending funds to Fomo’s fee vault is not always the user signer who placed the trade.
+My September 2 run classified 27,130 of 476,627 wallets, or 5.69%, as net positive. That does not mean 94.31% of Fomo users lost money. The query measures 90-day net SOL and stablecoin cash flow on Solana, not full realized and unrealized PnL. I later found another issue: the address sending funds to Fomo’s fee vault is not always the user signer who placed the trade..”
 
 ### Verdict
 
@@ -154,8 +156,8 @@ Trading execution is fast, but expect high fees and slippage on illiquid tokens 
 </tr>
 <tr>
 <th scope="row">Fees</th>
-<td><p>Variable depending on the token and the blockchain</p>
-<p>Third-party costs and price impact apply</p></td>
+<td><p>Solana spot: depends on order size and route. A $5 trade can carry a $0.10 or $0.95 Fomo fee under the standard schedule.</p>
+<p>Other networks: 0.50% standard spot fee plus network fees.</p></td>
 </tr>
 <tr>
 <th scope="row">Custody</th>
@@ -163,8 +165,8 @@ Trading execution is fast, but expect high fees and slippage on illiquid tokens 
 </tr>
 <tr>
 <th scope="row">Withdrawal</th>
-<td><p>Crypto</p>
-<p>Bank account (ACH, US only)</p></td>
+<td><p>Crypto withdrawals to an external wallet. I successfully withdrew funds to a Solana wallet.</p>
+<p>Bank withdrawals to US accounts through the mobile app, with identity verification</p></td>
 </tr>
 <tr>
 <th scope="row">Perps</th>
@@ -196,7 +198,7 @@ You can open a user’s profile to see their holdings, closed trades, and curren
 
 Traders can attach a “thesis” to their trades, like a social media post. Although these are not always useful and often look like this: “I like this meme” or “100 million or bust.” Some of the largest fomo accounts post actual theses for the tokens they buy and shill.
 
-Even though the app is designed to follow other traders, it has no copy-trading features as of this writing. You will have to manually trade what someone else is trading. Given that all trades are on the blockchain, you can probably build or find a tool that automatically copies someone’s trades. But I wouldn’t recommend that for two reasons: no one is 100% correct on their trades, and I wouldn’t connect an outside tool to my wallet.
+Even though the app is designed to follow other traders, it has no copy-trading features as of this writing. You will have to manually trade what someone else is trading. Given that all trades are on the blockchain, you can probably build or find a tool that automatically copies someone’s trades. But I wouldn’t recommend it for two reasons: no one is 100% right about their trades, and I wouldn’t connect an outside tool to my wallet.
 
 <figure class="article-figure article-figure--portrait">
   <img src="{{ '/assets/images/fomo-app-review/fomo-mobile-app.webp' | relative_url }}" alt="Fomo mobile app" width="946" height="2048" loading="lazy" decoding="async">
@@ -223,18 +225,27 @@ My test focused on the typical user experience:
 
 - Buying and selling small token positions.
 
+- Withdrawing funds to an external Solana wallet.
+
 - Watching how fees, liquidity, and price movements affected these positions.
 
 - Reviewing the perps markets without placing a leveraged trade.
 
-At one point, my home screen showed a balance of \$45 because two of my positions, PONS and STONK, each entered with \$5 (though the purchase was instantly worth \$4.71 and \$3.25 due to slippage and fees) saw a significant price increase. All other positions dropped below the \$2 threshold, meaning I can’t sell them, as \$2 is the minimum to exit a position.
+At one point, my home screen showed a balance of \$45 because two of my positions, PONS and STONK, each entered with \$5 (though the purchase was instantly worth \$4.71 and \$3.25 due to slippage and fees), saw a significant price increase. All other positions dropped below the \$2 threshold, meaning I can’t sell them, as \$2 is the minimum to exit a position.
 
 <figure class="article-figure">
   <img src="{{ '/assets/images/fomo-app-review/fomo-test-account-results.webp' | relative_url }}" alt="Fomo my account results" width="1277" height="1077" loading="lazy" decoding="async">
   <figcaption>Fomo my account results</figcaption>
 </figure>
 
-By the time I wrote this article, I hadn’t completed a withdrawal, but I assume the process is just as fast as the deposit because I’m essentially transferring between two crypto wallets on the Solana blockchain. Another withdrawal option is ACH for US traders.
+I successfully withdrew funds from Fomo to an external Solana wallet. My Fomo cash history shows three withdrawals on September 24.
+
+<figure class="article-figure article-figure--portrait">
+  <img src="{{ '/assets/images/fomo-app-review/withdraw.webp' | relative_url }}" alt="Fomo cash history showing three withdrawals on September 24, with wallet addresses redacted" loading="lazy" decoding="async">
+  <figcaption>My Fomo cash history after withdrawing to a Solana wallet. Wallet addresses are redacted.</figcaption>
+</figure>
+
+[Fomo’s help center](https://help.fomo.family/en/articles/14434429-withdrawing-to-your-bank-account) also documents US bank withdrawals through the mobile app, which require identity verification.
 
 Finally, I forked the public Dune query shared on X and added more output buckets. That part of the test covered 476,627 tagged Solana wallet addresses over a rolling 90-day window.
 
@@ -334,29 +345,23 @@ While it’s an excellent and fun way to trade meme coins, it’s not easy to ma
 
 ### Fees and slippage
 
-Fomo’s fees depend on the transaction size and type, the token, and the route. The fee displayed before confirmation is the one that applies, per [<u>Fomo’s terms</u>](https://fomo.family/terms).
+As of December 21, 2026, [Fomo’s published spot fee schedule](https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo) varies by network. On Solana, the route and order size determine the fee. On other supported networks, the standard spot fee is 0.50% per trade plus network fees. Fomo covers gas, priority fees, and token-account rent on Solana.
 
-In addition, users may incur separate liquidity-pool fees, gas on some networks, and price differences between expected and actual execution.
+On Fomo’s lower-fee Solana route, the fee is 0.10 USDC below 5 USDC, 2% from 5 to 47.50 USDC, 0.95 USDC from 47.50 to 190 USDC, and 0.50% from 190 USDC up. On other Solana routes, the fee is 0.50% with a 0.95 USDC minimum.
 
-Here’s what you could pay for a small memecoin trade:
+| Solana spot order | Lower-fee route | Other routes |
+|-------------------|-----------------|--------------|
+| \$5               | \$0.10          | \$0.95       |
+| \$50              | \$0.95          | \$0.95       |
+| \$500             | \$2.50          | \$2.50       |
 
-- Fomo’s buy or sell fee
+These examples use Fomo’s standard spot schedule before any referral discount. On a \$5 order, the Fomo fee alone can be 2% or 19% of the order value. Price impact, slippage, and any token-specific charges can also affect what you receive.
 
-- A liquidity-pool or routing fee
+Select major tokens have a 0.05% fee, with a minimum on smaller trades. An eligible referral lowers the standard 0.50% rate to 0.45%. The 0.05% rate and fixed small-trade charges stay the same.
 
-- Token-account rent and priority cost
+In my test, a position I bought for about \$5 was worth about \$3 almost immediately. I didn’t have a receipt or execution route that let me break down the difference between fees, price impact, slippage, and market movement.
 
-- Price impact caused by the order itself
-
-- Slippage between the quote and settlement
-
-- Market movement while the order is being routed
-
-- Another set of costs when the position is sold
-
-In my test, I bought about \$5 of a lesser-known token. The position dropped to about \$3 almost immediately. I don’t know what exactly caused \$2 in fees, since there was no transaction receipt or execution route to review. Some of it could have been price impact, slippage, fees, or other factors.
-
-The result was poor and worse than I expected. Moreover, the app wouldn’t let me sell a position that dropped below \$2. For comparison, this wouldn’t happen if you wanted to sell a meme coin on Solana on Jupiter Swap. On the latter, you can sell for cents if you want to.
+The app also wouldn’t let me sell a position after its value dropped below \$2.
 
 This doesn’t seem to be an isolated case. I’ve seen several X users complain about this as well.
 
@@ -365,7 +370,7 @@ This doesn’t seem to be an isolated case. I’ve seen several X users complain
 
 I can’t guarantee this is exactly what these X posts claim without seeing the transactions, but since I had similar results, I’m not overly skeptical.
 
-Get a 10% discount on Fomo’s trading fees by using <a href="https://fomo.family/r/lyslam" rel="sponsored noopener">my referral code</a> (I may earn a referral fee).
+Using <a href="https://fomo.family/r/lyslam" rel="sponsored noopener">my referral code</a> lowers the standard spot fee from 0.50% to 0.45% (I may earn a referral fee).
 
 ### Leaderboard problem
 
@@ -384,7 +389,7 @@ Moreover, top 10 traders held their largest positions in three to five tokens. T
 
 ## Are Fomo traders profitable? What the Dune data says {#are-fomo-traders-profitable-what-the-dune-data-says}
 
-The public evidence I found suggests that relatively few Fomo-tagged Solana wallets had positive cash flow during the period measured. It does not establish the full profit or loss for every user.
+The public Dune query tracks 90-day net cash flow for tagged Solana wallets. It excludes open positions and can misidentify traders in relayed transactions, so it can't establish how many Fomo traders were profitable.
 
 The data came from an X thread by @MidCurveMortal, who published a [<u>Dune query</u>](https://dune.com/queries/8354772) that identifies Fomo activity via a fee-router address.
 
@@ -520,13 +525,13 @@ Traders have already built some useful tools you can try to find the next potent
 
 Fomo’s best product is the social feed. You can track what the top traders buy and sell, and, more importantly, when. Granted, they could be wrong, so you shouldn’t follow them blindly. Use it as a starting point, then do your own due diligence. You may be a step closer to finding some gems.
 
-My testing found that fees and slippage are extremely high compared to swapping tokens on the Jupiter Swap. If you’re buying smaller amounts, you could end up paying half of what you paid for. Moreover, you could buy an illiquid token and be unable to sell, even if on paper you’re in profit.
+My testing found that fees and slippage are extremely high compared to swapping tokens on the Jupiter Swap. If you’re buying smaller amounts, you could end up paying half of what you paid for. Moreover, you could buy an illiquid token and be unable to sell it, even if, on paper, you’re in profit.
 
 However, the app is highly addictive and may not suit everyone. Never deposit more than you can afford to lose.
 
 The Dune data also does not prove that only 5% to 6% of Fomo users made money. It shows that a small share of tagged Solana wallets had positive cash flow under one proxy methodology. Because that methodology does not reconstruct complete PnL and may not always identify the actual user behind a relayed transaction, I couldn’t verify the true user-profitability rate.
 
-Get a 10% discount on Fomo’s trading fees by using <a href="https://fomo.family/r/lyslam" rel="sponsored noopener">my referral code</a> (I may earn a referral fee).
+Using <a href="https://fomo.family/r/lyslam" rel="sponsored noopener">my referral code</a> lowers the standard spot fee from 0.50% to 0.45% (I may earn a referral fee).
 
 ## Frequently asked questions {#frequently-asked-questions}
 
@@ -544,7 +549,7 @@ No crypto trading app is completely safe. Fomo uses a non-custodial Privy wallet
 
 ### Why did my token lose value immediately after I bought it? {#faq-why-did-my-token-lose-value}
 
-The displayed value can fall immediately due to the app fee, liquidity-pool fees, token rent, priority costs, price impact, slippage, or market movement. On very small trades, this can eat a huge chunk of the tokens.
+Trading fees, price impact, slippage, and market movement can all reduce the value you see after a trade. Fomo covers gas, priority fees, and token-account rent on Solana. Other networks can charge a separate network fee.
 
 ### What is the minimum trade or sell amount on Fomo? {#faq-minimum-trade-or-sell-amount}
 
