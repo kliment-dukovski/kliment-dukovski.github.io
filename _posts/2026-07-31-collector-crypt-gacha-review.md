@@ -3,7 +3,7 @@ layout: article
 title: "Collector Crypt Gacha Review: Are the Packs Worth It?"
 seo_title: "Collector Crypt Gacha Review: Odds, RTP & Risks (2026)"
 date: 2026-07-31
-last_modified_at: 2026-08-29
+last_modified_at: 2026-12-24
 category: "Solana"
 content_type: "Review"
 featured: true
@@ -58,20 +58,18 @@ faq:
   - question: "Can Collector Crypt cards be redeemed?"
     answer: "Yes, users can burn their NFT and redeem the physical card at any time. This process includes a 2% fee, plus shipping and taxes."
   - question: "How does the instant buyback work?"
-    answer: "The rate and availability depend on the pack and interface. Jupiter Gacha guarantees a buyback of at least 85% of the card’s insured value, paid in USDC and available for three days after the pull."
+    answer: "Jupiter Gacha shows the buyback rate on each pack page. Collector Crypt packs have a three-day window from the pull and base the offer on the card’s insured value. Phygitals packs have a seven-day window and base the offer on Phygitals’ estimated fair market value."
   - question: "Is Jupiter Gacha powered by Collector Crypt?"
-    answer: "Yes, Jupiter Gacha uses Collector Crypt backend infrastructure."
+    answer: "Collector Crypt is one of Jupiter Gacha’s two pack providers. Jupiter also offers Phygitals packs, which have their own buyback terms.."
   - question: "Is CARDS the same as owning equity in Collector Crypt?"
     answer: "No, CARDS is the native token of Collector Crypt and provides certain ecosystem benefits, but it doesn’t represent equity in the Collector Crypt company."
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/passive-income-article.css' | relative_url }}?v={{ site.github.build_revision }}">
 
-Collector Crypt is the latest craze in the NFT space, but is it worth it? At first glance, the Collector Crypt gacha appears to have a positive expected value, especially as advertised on the site. However, independent on-chain analyses found that most wallets did not finish ahead in realized cash, despite the platform generating substantial revenue.
+Collector Crypt is the latest craze in the NFT space, but is it worth it? At first glance, the Collector Crypt gacha appears to have a positive expected value, especially as advertised on the site. However, independent on-chain analyses found that most wallets did not finish ahead in realized cash, despite the platform generating substantial revenue. In this review, I've also included my first-hand Jupiter Gacha test (Jupiter Gacha uses Collector Crypt infrastructure), in which I spent \$225 across nine \$25 packs and received \$203.15 through instant buybacks. I opened nine $25 Collector Crypt packs on Jupiter Gacha and accepted the instant buyback for every pull. I spent $225 and got $203.15 back in USDC, a loss of $21.85. In this test, the cards’ combined insured value exceeded what I paid, but cashing out through instant buybacks still left me down.
 
-This Collector Crypt review explains how the gacha packs work, what “positive EV” actually measures, how much spending has been returned through instant buybacks, and whether the platform’s growth strengthens the investment case for CARDS. It also includes my first-hand Jupiter Gacha test, in which I spent \$225 across nine \$25 packs and received \$203.15 through instant buybacks.
-
-**Updated August 29, 2026:** This review now includes my first-hand results from opening nine \$25 Jupiter Gacha packs and accepting the instant buyback for every pull.
+This Collector Crypt review explains how the gacha packs work, what “positive EV” actually measures, how much spending has been returned through instant buybacks, and whether the platform’s growth strengthens the investment case for CARDS.
 
 ## Quick verdict: Are Collector Crypt packs worth it?
 
@@ -82,7 +80,7 @@ The advertised EV is typically based on insured card values, while instant buyba
 | Key finding                                                         | What it means                                                               |
 |---------------------------------------------------------------------|-----------------------------------------------------------------------------|
 | Advertised EV can exceed 100%                                       | It is based on insured card values, not guaranteed cash returns             |
-| A \$50 pack may have only \$47.06 of expected instant-buyback value | That equals approximately 94.1% immediately realizable RTP                  |
+| A $50 pack with $54.13 in expected insured value has an expected buyback of $46.01 at an 85% rate | About 92% of the pack price in USDC in this example |
 | Major analyses found 91.85%–94.2% buyback RTP                       | Around 5.8%–8.2% of spending was not returned through identifiable buybacks |
 | Only 22% of analyzed wallets finished ahead in cash                 | Most wallets did not realize a cash profit during Bitquery’s study period   |
 | The median wallet result was approximately −\$50                    | A few larger winners raised the average above the typical outcome           |
@@ -167,7 +165,7 @@ So a \$50 pack could have:
 |------------------------------------|-----------------------|
 | Expected insured value             | \$54.13               |
 | Expected net insured value         | \$4.13                |
-| Expected instant-buyback value     | Approximately \$46    |
+| Expected instant-buyback value     | Approximately \$46.01    |
 | Immediately realizable cash return | Approximately 92%     |
 | Expected net cash result           | Approximately –\$4.00 |
 
@@ -181,12 +179,25 @@ As a result, each pack can have a positive expected value based on insured card 
 
 While at first glance it seems every pack is worth more than it costs, on-chain data paints a different picture.
 
+### What are the odds on a $25 Collector Crypt pack?
+
+I checked Collector [Crypt Starter Pokemon Gacha Pack](https://collectorcrypt.com/gacha/pokemon_25) on 24 December 2026. It cost $25 and listed an instant buyback rate of 85% of the pulled card’s insured value.
+
+| Tier or value band shown on the pack page | Published chance |
+
+| Epic \$125 | 1% |
+| Rare \$55–\$125 | 4% |
+| Uncommon \$30–\$55 | 20% |
+| Common \$13–\$30 | 75% |
+
+These are the published odds for this pack. My nine-pack test below records what I received in a separate set of openings.
+
 ### Collector Crypt’s realized buyback RTP
 
 | Source                                                                              | Observation period        | User spending   | USDC returned to users through card buybacks\* | Buyback-to-sales ratio |
 |-------------------------------------------------------------------------------------|---------------------------|-----------------|------------------------------------------------|------------------------|
 | [Bitquery](https://bitquery.io/investigations/collector-crypt-jupiter-gacha) | December 2025 – July 2026 | \$622.6 million | \$586.6 million                                | 94.2%                  |
-| [DefiLlama](https://defillama.com/protocol/collector-crypt)                  | June 2025 – July 2026     | \$879.4 million | \$807.7 million                                | 91.85%                 |
+| [DefiLlama](https://defillama.com/protocol/collector-crypt) | Cumulative through July 30, 2026 | $893.23 million | $820.42 million | 91.85% |
 
 \* Retained cards by users are excluded from realized-cash calculations.
 
@@ -199,13 +210,11 @@ Approximately 22% of the analyzed wallets received more cash than they spent, ac
   <figcaption>Realized profit and loss across 17,544 analyzed wallets | Bitquery</figcaption>
 </figure>
 
-Probably the most discouraging finding was that those who spent more had the worst pulls. 714 wallets spent over \$100,000 on pack openings, with an average loss of \$41,302 per wallet. These are the biggest spenders, accounting for \$550 million of all packs opened.
-
-Those who spent under \$50 on one or two tries got better results 29% of the time and almost broke even on average.
+In [Bitquery’s study](https://bitquery.io/investigations/collector-crypt-jupiter-gacha), 29% of wallets that spent under $50 received more from buybacks than they spent on packs. Among wallets that spent more than $100,000, 19% finished ahead on the same measure, and the average wallet in that group was down $41,302 in realized cash.
 
 Although the original appeal and the advertisement evoke card-collecting nostalgia, Bitquery’s analysis showed that 68% of all pulls were instantly sold to Collector Crypt’s buyback mechanism, revealing that profit-seeking is the prevailing goal.
 
-This means the headline gacha volume is not fresh capital but rather *recycled* cash from users who instantly sell their cards and use the proceeds to open another pack. In the end, the results are clear: one in every five players got more money than they spent.
+This means the headline gacha volume isn't fresh capital but *recycled* cash from users who instantly sell their cards and use the proceeds to open another pack. In the end, the results are clear: one in every five players got more money than they spent.
 
 One of the best takes in this analysis is that “the jackpots are real and visible and the losses are quiet and private”.
 
@@ -239,7 +248,12 @@ My 90.29% result was slightly below the 91.85%–94.2% realized buyback RTP in t
 
 This test does not establish Jupiter Gacha’s long-term expected return, validate its published odds, or predict another user’s results. It demonstrates a narrower but important point: **positive insured value does not necessarily mean immediate cash profit**. In this nine-pack sample, accepting every instant buyback returned approximately 90 cents for each dollar spent.
 
-**Methodology:** I recorded the \$25 pack price and cross-checked the USDC buyback receipts against the corresponding Solana transactions. All nine cards were sold back; none were retained, shipped, or listed on the marketplace. Wallet addresses, transaction identifiers, individual receipts, and exact timestamps have been withheld to avoid publicly linking a personal wallet to my identity.
+**Methodology:** I recorded the \$25 pack price and cross-checked the USDC buyback receipts against the corresponding Solana transactions. All nine cards were sold back; none were retained, shipped, or listed on the marketplace. I withheld wallet addresses, transaction identifiers, individual receipts, and exact timestamps to avoid publicly linking a personal wallet to my identity.
+
+
+![Wallet transaction history showing USDC payments and buybacks from my nine-pack Jupiter Gacha test](/assets/images/collector-crypt-pulls.webp)
+
+*My Jupiter Gacha transaction receipts: nine $25 packs returned $203.15 through instant buybacks, a $21.85 loss before Solana transaction fees.*
 
 </section>
 
@@ -254,9 +268,9 @@ Once you open the pack, you have four options in Collector Crypt:
 | Marketplace sale        | Choose the asking price            | Fee and uncertain sale time |
 | Physical redemption     | Receive the graded card            | Shipping, VAT, and customs  |
 
-Collector Crypt lets you select multiple cards at once to list them on the marketplace in bulk, priced according to insured value. You can adjust the price if needed.
+Collector Crypt lets you select multiple cards at once and list them on the marketplace in bulk, priced based on insured value. You can adjust the price if needed.
 
-Buyback terms depend on where the pack was opened. On Jupiter Gacha, every pull has a guaranteed instant buyback of at least 85% of its insured value, paid in USDC and [available for three days after the pull](https://docs.jup.ag/user-docs/trade/gacha/instant-buyback). The exact percentage varies by pack and may change over time. After the window expires, the card remains yours, but the guaranteed Jupiter buyback cannot be reopened. If you use Collector Crypt directly, confirm the rate and expiration displayed for the specific card before relying on the offer.
+Jupiter Gacha offers packs from Collector Crypt and Phygitals. On Jupiter, Collector Crypt’s instant buyback window is three days from the pull. The offer is paid in USDC and based on a percentage of the card’s insured value. Phygitals packs have a seven-day window and use Phygitals’ estimated fair market value as the basis for their offers. Check the pack’s Instant buyback panel for the rate before opening. [Source: Jupiter Gacha FAQ](https://docs.jup.ag/user-docs/trade/gacha/faq).
 
 <aside class="article-callout article-callout--important" aria-label="Important" markdown="1">
 
@@ -274,7 +288,7 @@ If you want to redeem your Collector Crypt card, here’s how to do it:
 
 **Note:** There’s a 2% redemption fee, plus a \$5.99 shipping fee for the first card in the US (\$10.99 for shipments over \$500). For each additional card you redeem, there’s a \$3 shipping fee. Collector Crypt publishes its current regional rates and insurance charges in its [shipping documentation](https://docs.collectorcrypt.com/vault/shipping-api#rate-summary).
 
-Shipping to Canada, Europe, and the rest of the world is much more expensive.
+Shipping to Canada, Europe, and the rest of the world costs more.
 
 - Canadians pay \$20.99 for the first card + \$3 for each additional card
 
@@ -286,7 +300,7 @@ All shipments are insured up to \$5,000. Shipments over \$5,000 are covered at a
 
 </aside>
 
-If you decide to keep your cards, there’s a bonus option: borrow against them on Jupiter’s Offerbook.
+If you decide to keep your cards, you can borrow against them on Jupiter’s Offerbook.
 
 Here’s how it works:
 
@@ -311,7 +325,7 @@ Here’s how it works:
 
 <ol start="4">
   <li>Select <strong>Collector Crypt.</strong></li>
-  <li>Choose the card you wish to use as a collateral.</li>
+  <li>Choose the card you wish to use as collateral.</li>
   <li>Select <strong>Ask for a Loan</strong>.</li>
   <li>Fill out the details, such as APR, loan term, and the amount you’re requesting.</li>
   <li>Wait for lenders to accept your offer.</li>
@@ -319,7 +333,7 @@ Here’s how it works:
 
 ## Is Collector Crypt fair?
 
-Collector Crypt uses [a Verifiable Random Function (VRF)](https://docs.collectorcrypt.com/gacha/vrf), which can be seen as a random-number generator that produces a cryptographic receipt. Users can then verify that the pack’s result was generated according to the published process rather than being secretly generated in the background by Collector Crypt.
+Collector Crypt uses [a Verifiable Random Function (VRF)](https://docs.collectorcrypt.com/gacha/vrf), which is a random-number generator that produces a cryptographic receipt. Users can then verify that the pack’s result was generated according to the published process rather than being secretly generated in the background by Collector Crypt.
 
 Here’s how the process works:
 
@@ -331,7 +345,7 @@ Here’s how the process works:
 
 4.  Another part selects a card from the pool of eligible cards.
 
-The result and additional information are recorded on the Solana blockchain. Users can enter the pack’s memo on Collector Crypt’s verification page to confirm that the result matches the on-chain records. If there’s any tampering, the verification would fail.
+The result and additional information are recorded on the Solana blockchain. Users can enter the pack’s memo on Collector Crypt’s verification page to confirm that the result matches the on-chain records. If there’s any tampering, the verification will fail.
 
 You can also verify by opening:
 
@@ -343,13 +357,13 @@ Call `GET /api/vrf/verify?memo=YOUR_MEMO`
 
 While opening Collector Crypt packs can be a fun and engaging way to try your luck at finding a rare card, there are risks to consider.
 
-First, there are no guarantees that the cards you open will be worth more than you paid for your pack. In fact, there’s a negative cash EV with instant buybacks. Bitquery analyzed on-chain results and found that only 22% of wallets made more money than they spent on packs. That means four out of five wallets lost money. This was especially pronounced among those who repeatedly opened new packs.
+First, there's no guarantee the cards you open will be worth more than you paid for the pack. In fact, there’s a negative cash EV with instant buybacks. Bitquery analyzed on-chain results and found that only 22% of wallets made more money than they spent on packs, meaning about four in five analyzed wallets received no more in buybacks than they spent on packs during the study period (excluding the value of cards they kept or sold elsewhere). This was especially pronounced among those who repeatedly opened new packs.
 
 The *turbo* pack-opening feature can encourage loss-chasing because it instantly sells common cards and recycles the USDC into new packs. If rapid reopening makes it harder to stick to a budget, turn off turbo and set a firm spending limit before opening packs.
 
 Collector Crypt has further automated this loop through a separate tab called Yolo. Users enter the amount of USDC they want to spend, and the platform buys packs, opens them, and sells common cards automatically. This increases the risk of rapid loss-chasing.
 
-On top of these risks, there are operational risks of custody, redemption, shipping, and smart contract exploits. Even though Collector Crypt ensures that everything goes smoothly, no one can guarantee the complete safety of your cards.
+On top of these risks, there are operational risks of custody, redemption, shipping, and smart contract exploits. Even though Collector Crypt works to keep everything running smoothly, no one can guarantee the complete safety of your cards.
 
 ## How does Collector Crypt make money?
 
@@ -373,13 +387,13 @@ Notably, the \$72.81 million retained from gacha pack activity should not be des
 
 ### Marketplace royalties
 
-Another revenue source for the company is fees collected when cards are traded through its marketplace. DefiLlama recorded about \$2.79 million in cumulative marketplace royalties, which is substantially less than the retained spread from gacha activity, but it’s still strong.
+Another revenue source is fees collected when cards are traded through its marketplace. DefiLlama recorded about \$2.79 million in cumulative marketplace royalties, which is substantially less than the retained spread from gacha activity, but it’s still strong.
 
 ## Collector Crypt token CARDS: is it a good investment?
 
-Collector Crypt launched its native token, CARDS, in August 2025, with a total supply of 2 billion. Reported circulating supply differed across trackers on July 31, 2026: [DefiLlama displayed approximately 257.55 million](https://defillama.com/protocol/collector-crypt), while [Binance displayed approximately 415.9 million](https://www.binance.com/en/price/collector-crypt).
+Collector Crypt launched its native token, CARDS, in August 2025, with a total supply of 2 billion. Circulating supply as of December 2026 was [548.5 million tokens](https://collectorcrypt.com/tokenomics), with 42.6 million tokens unlocking each month until 29 July 2027.
 
-The token's primary utility is earning gacha points each month based on how many CARDS tokens you hold in your wallet. The current rate is 0.4 points per CARDS token. These points can be used to open packs on the Collector Crypt platform, according to [Collector Crypt’s Discord information](https://discord.com/invite/CollectorCrypt).
+The token's primary utility is earning gacha points each month based on how many CARDS tokens you hold in your wallet. The current rate is 0.4 points per CARDS token. You can use these points to open packs on the Collector Crypt platform, according to [Collector Crypt’s Discord information](https://discord.com/invite/CollectorCrypt).
 
 | Pack            | Points required | CARDS required to earn that many points each month |
 |-----------------|-----------------|----------------------------------------------------|
@@ -426,7 +440,7 @@ Despite Collector Crypt’s success as a business, there is no guarantee that th
 
 If you want to buy the CARDS token, here’s a step-by-step guide:
 
-1.  **Download a Solana wallet** if you don’t already have one. I recommend the Jupiter wallet for its low fees and access to features unavailable in other wallets. Phantom, Solflare, and Backpack are also excellent options.
+1.  **Download a Solana wallet** if you don’t already have one. I recommend the Jupiter wallet for its low fees and access to features other wallets don't offer. Phantom, Solflare, and Backpack are also excellent options.
 
 2.  **Create a wallet account** and keep your seed phrase on paper. Don’t take photos of your seed phrase or store it digitally on your computer.
 
@@ -476,11 +490,11 @@ Yes, users can burn their NFT and redeem the physical card at any time. This pro
 
 ### How does the instant buyback work?
 
-The rate and availability depend on the pack and interface. Jupiter Gacha guarantees a buyback of at least 85% of the card’s insured value, paid in USDC and available for three days after the pull. The percentage varies by pack and may change over time.
+Jupiter Gacha shows the buyback rate on each pack page. Collector Crypt packs have a three-day window from the pull and base the offer on the card’s insured value. Phygitals packs have a seven-day window and base the offer on Phygitals’ estimated fair market value.
 
 ### Is Jupiter Gacha powered by Collector Crypt?
 
-Yes, Jupiter Gacha uses Collector Crypt backend infrastructure.
+Collector Crypt is one of Jupiter Gacha’s two pack providers. Jupiter also offers Phygitals packs, which have their own buyback terms.
 
 ### Is CARDS the same as owning equity in Collector Crypt?
 
