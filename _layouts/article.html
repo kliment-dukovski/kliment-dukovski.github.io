@@ -124,12 +124,24 @@
         </a>
 
         <p class="article-kicker">
-          {{ page.category | escape }}
-          ·
-          <time datetime="{{ page.date | date_to_xmlschema }}">
-            {{ page.date | date: "%B %-d, %Y" }}
-          </time>
-        </p>
+  {{ page.category | escape }}
+  · Published
+  <time datetime="{{ page.date | date_to_xmlschema }}">
+    {{ page.date | date: "%B %-d, %Y" }}
+  </time>
+
+  {% if page.last_modified_at %}
+    {% assign published_date = page.date | date: "%s" | plus: 0 %}
+    {% assign updated_date = page.last_modified_at | date: "%s" | plus: 0 %}
+
+    {% if updated_date > published_date %}
+      · Updated
+      <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">
+        {{ page.last_modified_at | date: "%B %-d, %Y" }}
+      </time>
+    {% endif %}
+  {% endif %}
+</p>
 
         <h1>{{ page.title | escape }}</h1>
 
