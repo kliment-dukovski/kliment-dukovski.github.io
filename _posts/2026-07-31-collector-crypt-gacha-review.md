@@ -60,14 +60,16 @@ faq:
   - question: "How does the instant buyback work?"
     answer: "Jupiter Gacha shows the buyback rate on each pack page. Collector Crypt packs have a three-day window from the pull and base the offer on the card’s insured value. Phygitals packs have a seven-day window and base the offer on Phygitals’ estimated fair market value."
   - question: "Is Jupiter Gacha powered by Collector Crypt?"
-    answer: "Collector Crypt is one of Jupiter Gacha’s two pack providers. Jupiter also offers Phygitals packs, which have their own buyback terms.."
+    answer: "Collector Crypt is one of Jupiter Gacha’s two pack providers. Jupiter also offers Phygitals packs, which have their own buyback terms."
   - question: "Is CARDS the same as owning equity in Collector Crypt?"
     answer: "No, CARDS is the native token of Collector Crypt and provides certain ecosystem benefits, but it doesn’t represent equity in the Collector Crypt company."
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/passive-income-article.css' | relative_url }}?v={{ site.github.build_revision }}">
 
-Collector Crypt is the latest craze in the NFT space, but is it worth it? At first glance, the Collector Crypt gacha appears to have a positive expected value, especially as advertised on the site. However, independent on-chain analyses found that most wallets did not finish ahead in realized cash, despite the platform generating substantial revenue. In this review, I've also included my first-hand Jupiter Gacha test (Jupiter Gacha uses Collector Crypt infrastructure), in which I spent \$225 across nine \$25 packs and received \$203.15 through instant buybacks. I opened nine $25 Collector Crypt packs on Jupiter Gacha and accepted the instant buyback for every pull. I spent $225 and got $203.15 back in USDC, a loss of $21.85. In this test, the cards’ combined insured value exceeded what I paid, but cashing out through instant buybacks still left me down.
+Collector Crypt is the latest craze in the NFT space, but is it worth it? At first glance, the Collector Crypt gacha appears to have a positive expected value, especially as advertised on the site. However, independent on-chain analyses found that most wallets did not finish ahead in realized cash, despite the platform generating substantial revenue.
+
+In this review, I've also included my first-hand Jupiter Gacha test (Jupiter Gacha uses Collector Crypt infrastructure), in which I spent \$225 across nine \$25 packs and received \$203.15 through instant buybacks. I opened nine $25 Collector Crypt packs on Jupiter Gacha and accepted the instant buyback for every pull. I spent $225 and got $203.15 back in USDC, a $21.85 loss. In this test, the cards’ combined insured value exceeded what I paid, but cashing out through instant buybacks still left me down.
 
 This Collector Crypt review explains how the gacha packs work, what “positive EV” actually measures, how much spending has been returned through instant buybacks, and whether the platform’s growth strengthens the investment case for CARDS.
 
