@@ -3,7 +3,7 @@ layout: article
 title: "Fomo App Review 2026: Fees, Risks & On-Chain Data"
 seo_title: "Fomo App Review 2026: Fees, Risks & On-Chain Data"
 date: 2026-09-13
-last_modified_at: 2026-10-17
+last_modified_at: 2026-12-21
 toc: true
 category: "Crypto"
 content_type: "Review"
