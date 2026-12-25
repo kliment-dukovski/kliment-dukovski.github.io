@@ -1409,3 +1409,157 @@ body[data-page="work"] main > .section {
 
 .archive-external-work { margin-block: 48px; }
 [data-article-continuation][hidden] { display: none; }
+
+/* Night mode */
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  --paper: #101923;
+  --surface: #14212d;
+  --ink: #ecf1f7;
+  --muted: #a7b6c8;
+  --line: #2a3948;
+  --line-strong: #43566b;
+  --accent: #81b6fc;
+  --accent-deep: #9ac7ff;
+  --footer: #0b121c;
+  --footer-muted: #a7b6c8;
+}
+
+/* Header */
+html[data-theme="dark"] .site-header {
+  background: var(--paper);
+}
+
+/* Primary buttons */
+html[data-theme="dark"] .button:not(.secondary) {
+  background: linear-gradient(135deg, #2375c9, #155398);
+  border-color: #2375c9;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .button:not(.secondary):hover {
+  background: transparent;
+  color: var(--accent);
+}
+
+html[data-theme="dark"] .button.secondary:hover,
+html[data-theme="dark"] .filter-button.is-active,
+html[data-theme="dark"] .filter-button:hover {
+  background: #2063ab;
+  color: #ffffff;
+}
+
+/* Homepage and credentials */
+html[data-theme="dark"] .homepage-credentials {
+  background: var(--surface);
+}
+
+html[data-theme="dark"] .credential-card {
+  background: var(--paper);
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .credential-date {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .credential-skills li {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .credential-project,
+html[data-theme="dark"] .contact-strip + .fiction-preview,
+html[data-theme="dark"] .homepage-capabilities .service-card:nth-child(odd) {
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .facts dd {
+  color: var(--ink);
+}
+
+/* Fiction Hub */
+html[data-theme="dark"] body[data-page="fiction"] .fiction-world-cta {
+  background: var(--surface);
+}
+
+/* Article formatting */
+html[data-theme="dark"] .article-content pre {
+  background: var(--surface);
+}
+
+html[data-theme="dark"] .article-contents-sidebar,
+html[data-theme="dark"] .article-contents-dialog,
+html[data-theme="dark"] .article-contents-trigger,
+html[data-theme="dark"] .article-contents-dialog-header,
+html[data-theme="dark"] .article-contents-dialog button {
+  background: var(--surface);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .article-content a[aria-current="location"].article-contents-link {
+  background: rgba(18, 165, 148, 0.15);
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .solana-programming-body .solana-concept-box {
+  background: var(--surface);
+  border-color: var(--line);
+  border-left-color: var(--accent);
+}
+
+html[data-theme="dark"] .stock-memecoins-body th,
+html[data-theme="dark"] .stock-memecoins-body tbody tr:nth-child(even) {
+  background: var(--surface);
+}
+
+html[data-theme="dark"] .fomo-review-panel--pros h3,
+html[data-theme="dark"] .solana-guide-panel--pros h3 {
+  color: #6edbb4;
+}
+
+html[data-theme="dark"] .fomo-review-panel--cons h3,
+html[data-theme="dark"] .solana-guide-panel--cons h3 {
+  color: #f2b976;
+}
+
+html[data-theme="dark"] .article-callout--case-study::before {
+  color: #b0aaff;
+}
+
+/* Theme toggle */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--ink);
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 720px) {
+  .theme-toggle {
+    width: 44px;
+    height: 44px;
+    margin-top: 18px;
+  }
+}
