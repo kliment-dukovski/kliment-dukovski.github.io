@@ -18,6 +18,18 @@ description: "Crypto and finance writer with 11+ years of experience in market r
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+    /* The shared stylesheet was designed for three cards in one row.
+       Align the first and third cards in the new two-column grid. */
+    .homepage-capabilities .service-grid > .service-card:nth-child(odd) {
+      padding-left: 0;
+      padding-right: clamp(1rem, 2.3vw, 1.75rem);
+      border-right: 1px solid #cbd8e5;
+    }
+    .homepage-capabilities .service-grid > .service-card:nth-child(even) {
+      padding-left: clamp(1rem, 2.3vw, 1.75rem);
+      padding-right: 0;
+      border-right: 0;
+    }
     .homepage-credentials {
       background: #f5f9fc;
     }
@@ -87,6 +99,11 @@ description: "Crypto and finance writer with 11+ years of experience in market r
       .credential-project {
         grid-template-columns: minmax(0, 1fr);
       }
+      .homepage-capabilities .service-grid > .service-card:nth-child(n) {
+        padding-left: 0;
+        padding-right: 0;
+        border-right: 0;
+      }
       .credential-project .more-link { justify-self: start; }
     }
   </style>
@@ -118,7 +135,6 @@ description: "Crypto and finance writer with 11+ years of experience in market r
         <a href="fiction.html" data-nav-page="fiction">Fiction Hub</a>
         <a href="work-history.html" data-nav-page="work">Work History</a>
         <a href="#contact">Contact</a>
-        <a href="assets/files/Kliment-Dukovski-Resume.pdf" download aria-label="Download Kliment Dukovski résumé as a PDF">Résumé</a>
       </nav>
     </div>
   </header>
@@ -228,6 +244,24 @@ description: "Crypto and finance writer with 11+ years of experience in market r
       </div>
     </section>
 
+    <section class="section compact" aria-labelledby="work-heading">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="section-label">Selected experience</p>
+            <h2 id="work-heading">Work History</h2>
+          </div>
+          <p class="section-note">Selected roles from 11+ years of writing across crypto, finance, and investing.</p>
+        </header>
+
+        {% include work-list.html limit=3 %}
+
+        <div class="section-end">
+          <a class="more-link" href="work-history.html">Read full work history →</a>
+        </div>
+      </div>
+    </section>
+
     <section class="section homepage-credentials" id="certifications" aria-labelledby="certifications-heading">
       <div class="container">
         <header class="section-head">
@@ -265,23 +299,17 @@ description: "Crypto and finance writer with 11+ years of experience in market r
       </div>
     </section>
 
-    <section class="section compact" aria-labelledby="work-heading">
-      <div class="container">
-        <header class="section-head">
-          <div>
-            <p class="section-label">Selected experience</p>
-            <h2 id="work-heading">Work History</h2>
-          </div>
-          <p class="section-note">Selected roles from 11+ years of writing across crypto, finance, and investing.</p>
-        </header>
-
-        {% include work-list.html limit=3 %}
-
-        <div class="section-end">
-          <a class="more-link" href="work-history.html">Read full work history →</a>
-        </div>
+    <aside class="container contact-strip" id="contact" aria-label="Contact">
+      <div>
+        <p class="section-label">Get in touch</p>
+        <h2>Looking for an experienced crypto, finance, or market research writer?</h2>
+        <p>Available for remote full-time, part-time, contract, and freelance opportunities. Based in North Macedonia (CET/CEST). Available to work US hours.</p>
       </div>
-    </section>
+      <div class="contact-actions">
+        <a class="button" href="mailto:dukovski.kliment@gmail.com">Send an email</a>
+        <a class="button secondary" href="https://www.linkedin.com/in/klimentdukovski/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      </div>
+    </aside>
 
     <section class="section compact fiction-preview" aria-labelledby="fiction-heading">
       <div class="container fiction-preview-inner">
@@ -295,19 +323,6 @@ description: "Crypto and finance writer with 11+ years of experience in market r
         </div>
       </div>
     </section>
-
-    <aside class="container contact-strip" id="contact" aria-label="Contact">
-      <div>
-        <p class="section-label">Get in touch</p>
-        <h2>Looking for an experienced crypto, finance, or market research writer?</h2>
-        <p>Available for remote full-time, part-time, contract, and freelance opportunities. Based in North Macedonia (CET/CEST). Available to work US hours.</p>
-      </div>
-      <div class="contact-actions">
-        <a class="button" href="mailto:dukovski.kliment@gmail.com">Send an email</a>
-        <a class="button secondary" href="https://www.linkedin.com/in/klimentdukovski/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-        <a class="button secondary" href="assets/files/Kliment-Dukovski-Resume.pdf" download>Download résumé</a>
-      </div>
-    </aside>
   </main>
 
   <footer class="site-footer">
