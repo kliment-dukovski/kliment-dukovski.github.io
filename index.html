@@ -12,6 +12,84 @@ description: "Crypto and finance writer with 11+ years of experience in market r
   {% include seo.html %}
   <meta name="theme-color" content="#ffffff">
   <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}?v={{ site.github.build_revision }}">
+  <style>
+    /* Homepage-specific capability and credential layout. */
+    .homepage-capabilities .service-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .homepage-credentials {
+      background: #f5f9fc;
+    }
+    .credential-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(1.25rem, 3vw, 2.5rem);
+      padding: clamp(1rem, 2.5vw, 2rem);
+      border: 1px solid #cbdbe8;
+      background: #fff;
+    }
+    .credential-image {
+      display: block;
+      line-height: 0;
+    }
+    .credential-image img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 3px;
+    }
+    .credential-copy h3, .credential-project h3 {
+      margin: 0 0 .5rem;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.35rem, 2.5vw, 1.7rem);
+      font-weight: 400;
+      line-height: 1.2;
+    }
+    .credential-date {
+      color: #59708f;
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      margin: 0 0 1rem;
+    }
+    .credential-skills {
+      display: flex;
+      flex-wrap: wrap;
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0;
+      gap: .375rem;
+    }
+    .credential-skills li {
+      padding: .25rem .625rem;
+      background: #ecf3f9;
+      border: 1px solid #d5e2ee;
+      color: #344e6a;
+      font-size: .8rem;
+      border-radius: 2px;
+    }
+    .credential-project {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 1rem 2rem;
+      border-top: 1px solid #cbdbe8;
+      margin-top: 1.5rem;
+      padding-top: 1.5rem;
+    }
+    .credential-project p { margin-bottom: 0; }
+    @media (max-width: 720px) {
+      .homepage-capabilities .service-grid,
+      .credential-card,
+      .credential-project {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .credential-project .more-link { justify-self: start; }
+    }
+  </style>
   <script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.github.build_revision }}" defer></script>
 </head>
 <body data-page="about">
@@ -108,14 +186,13 @@ description: "Crypto and finance writer with 11+ years of experience in market r
 
     {% include published-elsewhere.html %}
 
-    <section class="section" aria-labelledby="services-heading">
+    <section class="section homepage-capabilities" aria-labelledby="services-heading">
       <div class="container">
         <header class="section-head">
           <div>
             <p class="section-label">Capabilities</p>
             <h2 id="services-heading">What I Do</h2>
           </div>
-          <p class="section-note">Content for financial audiences, editorial teams, and technology products.</p>
         </header>
 
         <div class="service-grid">
@@ -134,6 +211,11 @@ description: "Crypto and finance writer with 11+ years of experience in market r
             <h3>Market Research &amp; Data-Driven Content</h3>
             <p>Market research, investment analysis, industry reports, trend analysis, product research, and expert commentary built from primary sources, market data, on-chain data, and hands-on product testing.</p>
           </article>
+          <article class="service-card">
+            <p class="service-number">04</p>
+            <h3>Technical Writing &amp; Developer Documentation</h3>
+            <p>Developer tutorials, blockchain documentation, implementation guides, and technical explainers backed by hands-on experience building and testing Solana applications using Rust and Anchor.</p>
+          </article>
         </div>
 
         <p class="expertise-line"><strong>Tools I use:</strong> WordPress · Google Search Console · Ahrefs · Semrush · Dune Analytics · Blockchain explorers</p>
@@ -143,6 +225,43 @@ description: "Crypto and finance writer with 11+ years of experience in market r
           <p>At Finder, I updated personal-finance content for search, with multiple pages reaching the first page and select keywords reaching the top spot. On my independent site, I manage research, fact-checking, revisions, and publishing. The Fomo review shows that process: testing the product, rerunning a Dune query, and separating wallet cash flow from claims about trader profitability.</p>
           <a class="more-link" href="/articles/fomo-app-review/#are-fomo-traders-profitable-what-the-dune-data-says">See the research and its limitations →</a>
         </aside>
+      </div>
+    </section>
+
+    <section class="section homepage-credentials" id="certifications" aria-labelledby="certifications-heading">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <h2 id="certifications-heading">Certifications &amp; Technical Projects</h2>
+          </div>
+        </header>
+
+        <article class="credential-card">
+          <a class="credential-image" href="https://turbin3.org/verify/jJAONpZ383Hr" target="_blank" rel="noopener noreferrer" aria-label="Verify Kliment Dukovski's Turbin3 certificate (opens in a new tab)">
+            <img src="{{ '/assets/images/turbin3-certificate-kliment-dukovski.webp' | relative_url }}" alt="Kliment Dukovski's Turbin3 Builders Cohort Q4 2026 certificate of completion" width="2000" height="1414" loading="lazy" decoding="async">
+          </a>
+          <div class="credential-copy">
+            <h3>Turbin3 — Solana Builders Cohort</h3>
+            <p class="credential-date">Q4 2026 · Issued <time datetime="2026-12-24">December 24, 2026</time></p>
+            <p>Completed hands-on Solana development training covering smart contracts, token programs, program-derived addresses, cross-program invocations, and testing.</p>
+            <ul class="credential-skills" aria-label="Technologies">
+              <li>Solana</li>
+              <li>Rust</li>
+              <li>Anchor</li>
+            </ul>
+            <div class="actions">
+              <a class="button" href="https://turbin3.org/verify/jJAONpZ383Hr" target="_blank" rel="noopener noreferrer">Verify certificate ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="credential-project">
+          <div>
+            <h3>Solana Portfolio Rebalancer</h3>
+            <p>Co-developed a Solana application designed to automatically rebalance a two-asset portfolio to a 50/50 market-value allocation.</p>
+          </div>
+          <a class="more-link" href="https://github.com/kliment-dukovski/rebalancer" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </article>
       </div>
     </section>
 
