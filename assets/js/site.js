@@ -258,3 +258,59 @@
     });
   }
 })();
+
+/* Light and night mode */
+(() => {
+  const root = document.documentElement;
+  const nav = document.querySelector(".site-nav");
+
+  if (!nav || nav.querySelector(".theme-toggle")) return;
+
+  const button = document.createElement("button");
+
+  button.type = "button";
+  button.className = "theme-toggle";
+
+  function applyTheme(theme) {
+    root.dataset.theme = theme;
+
+    const isDark = theme === "dark";
+
+    button.textContent = isDark ? "☀" : "☾";
+
+    const label = isDark
+      ? "Switch to light mode"
+      : "Switch to night mode";
+
+    button.setAttribute("aria-label", label);
+    button.title = label;
+
+    const themeColor = document.querySelector(
+      'meta[name="theme-color"]'
+    );
+
+    if (themeColor) {
+      themeColor.content = isDark ? "#101923" : "#ffffff";
+    }
+  }
+
+  button.addEventListener("click", () => {
+    const theme = root.dataset.theme === "dark"
+      ? "light"
+      : "dark";
+
+    applyTheme(theme);
+
+    try {
+      localStorage.setItem("portfolio-theme", theme);
+    } catch (error) {
+      // Theme still works if storage is unavailable.
+    }
+  });
+
+  nav.appendChild(button);
+
+  applyTheme(
+    root.dataset.theme === "dark" ? "dark" : "light"
+  );
+})();
