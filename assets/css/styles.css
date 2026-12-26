@@ -1649,3 +1649,21 @@ html[data-theme="dark"] .theme-toggle-sun {
     inset: -10px 0;
   }
 }
+
+/* Simplified article search */
+.article-tools {
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+/* Visually hide the label and article count */
+.article-search > span,
+.article-results {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
