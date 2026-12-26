@@ -1667,3 +1667,10 @@ html[data-theme="dark"] .theme-toggle-sun {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+@media (max-width: 720px) {
+  .hero-title-second-line {
+    display: inline;
+    margin-top: 0;
+  }
+}
