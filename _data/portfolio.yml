@@ -1,0 +1,48 @@
+# Short descriptions for the portfolio cards. New posts fall back to their own summaries.
+articles:
+  create-spl-tokens-nfts-solana-typescript: "Create a token, transfer it between wallets, then mint and update an NFT on Solana devnet."
+  solana-programming-concepts-vault: "Follow a deposit and a withdrawal through a vault built in Rust with Anchor."
+  stock-paired-memecoins-crypto-beneficiaries: "I traced the trading fees behind memecoins paired with tokenized stocks to see who benefits."
+  fomo-app-review: "I tested Fomo with $20 and checked the data behind the claim that only 5% of traders make money."
+  how-to-use-solana: "From setting up a wallet to sending funds, swapping tokens, staking SOL, and cashing out."
+  collector-crypt-gacha-review: "What I learned from opening nine packs and checking the buyback offers against the advertised odds."
+  best-solana-passive-income: "A comparison of five sources of yield, including SOL staking and stablecoin lending."
+  jupiter-jup-best-altcoin-next-crypto-cycle: "Jupiter has expanded beyond token swaps. What does its growth mean for JUP holders?"
+
+work:
+  "klimentdukovski.com":
+    period: "2026 – Present"
+    role: "Independent Writer & Publisher"
+    description: "I test products, analyze on-chain data, and publish original research and developer tutorials. I handle every step from source checks to updates."
+    url: "/articles/"
+    label: "Articles"
+  "ClickOut Media":
+    period: "2023 – 2025"
+    role: "Crypto Writer & Editor"
+    description: "I wrote and ghostwrote more than 1,400 pieces, from exchange reviews and buying guides to news and product launches."
+    url: "https://cryptonews.com/cryptocurrency/how-to-buy-thorchain-crypto/"
+    label: "Ghostwritten sample"
+  "Finder":
+    period: "2018 – 2023"
+    role: "Personal Finance Writer"
+    description: "I wrote more than 700 articles on investments, crypto, credit cards, and mortgages. I also updated older guides to improve their search rankings."
+    url: "https://www.finder.com/author/klimentdukovski"
+    label: "Author archive"
+  "Finbold":
+    period: "Contributor"
+    role: "Finance & Crypto Writer"
+    description: "I contributed stories on financial markets and cryptocurrency."
+    url: "https://finbold.com/author/kliment/"
+    label: "Author archive"
+  "Multiple publications":
+    period: "Freelance"
+    role: "Financial Writer"
+    description: "I delivered over 700 articles on forex, investing, and technical analysis. For one project I tested more than 200 trading robots and wrote an ebook about choosing between them."
+    url: "https://www.upwork.com/freelancers/~016bba957e62758695"
+    label: "Upwork profile"
+  "Independent publishing":
+    period: "Ongoing"
+    role: "Science Fiction Author"
+    description: "I write the Titanomachia and Flesh and Steel series."
+    url: "/fiction.html"
+    label: "Fiction Hub"

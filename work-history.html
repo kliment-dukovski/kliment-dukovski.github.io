@@ -3,59 +3,11 @@ social_image: "/assets/images/social-work.png"
 title: "Work History"
 description: "Professional writing experience and selected published work by Kliment Dukovski."
 permalink: /work-history.html
+layout: portfolio
+section: history
 ---
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% include seo.html %}
-  <meta name="theme-color" content="#ffffff">
-  <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}?v={{ site.github.build_revision }}">
-  <script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.github.build_revision }}" defer></script>
-</head>
-<body data-page="work">
-  <a class="skip-link" href="#main-content">Skip to content</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="identity" href="/" aria-label="Kliment Dukovski home page">
-        <span class="avatar"><img src="assets/images/profile.png" alt="Kliment Dukovski" width="84" height="84"></span>
-        <span class="identity-copy"><strong>Kliment Dukovski</strong><span>Writer · Editor · Market Research</span></span>
-      </a>
-      <button class="menu-button" type="button" data-menu-button aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span></button>
-      <nav class="site-nav" id="site-navigation" data-menu aria-label="Primary navigation">
-        <a href="/" data-nav-page="about">Home</a>
-        <a href="/articles/" data-nav-page="articles">My Articles</a>
-        <a href="fiction.html" data-nav-page="fiction">Fiction Hub</a>
-        <a href="work-history.html" data-nav-page="work">Work History</a>
-        <a href="/#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <header class="page-hero">
-      <div class="container page-hero-inner">
-        <div>
-          <h1>Work History</h1>
-        </div>
-      </div>
-    </header>
-
-    <section class="section" aria-label="Complete work history">
-      <div class="container">
-        {% include work-list.html %}
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>© <span data-current-year>{{ site.time | date: "%Y" }}</span> Kliment Dukovski</span>
-      <span><a href="/">Back to portfolio</a></span>
-    </div>
-  </footer>
-  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a5a2a0946bec4f4d86312fb2585818bd"}'></script><!-- End Cloudflare Web Analytics -->
-</body>
-</html>
+<div id="history" class="wrap page inner">
+  <h1>Work History</h1>
+  <div id="past">{% include work-list.html %}</div>
+  {% include portfolio-projects.html %}
+</div>

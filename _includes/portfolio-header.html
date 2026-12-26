@@ -1,0 +1,22 @@
+{% assign active_section = page.section | default: 'articles' %}
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="letter" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+<symbol id="crescent" viewBox="0 0 24 24"><path d="M21 14a9.3 9.3 0 0 1-11-11 9.4 9.4 0 1 0 11 11Z"/></symbol>
+<symbol id="social" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h5.6l5.45 7.35L19.4 2h2.3l-7.55 8.8L22.5 22H17L11 14 4.1 22H1.7l8.2-9.5zm3.4 1.7L17.9 20.3h1.6L6.85 3.7Z"/></symbol>
+<symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2ZM4.2 9.3h3.25V20H4.2ZM5.8 4a1.88 1.88 0 1 0 0 3.76A1.88 1.88 0 1 0 5.8 4Zm4 5.3h3.1v1.45h.05c.44-.85 1.54-1.73 3.15-1.73 3.38 0 4 2.22 4 5.12V20h-3.25v-5.25c0-1.25 0-2.87-1.78-2.87-1.8 0-2.03 1.37-2.03 2.78V20H9.8Z"/></symbol>
+</defs></svg>
+<a href="#main-content" class="skip">Skip to content</a>
+<header class="bar"><div class="wrap top">
+<a class="brand" href="{{ '/' | relative_url }}" aria-label="Kliment Dukovski home">Kliment Dukovski</a>
+<nav id="nav" aria-label="Main">
+    <a href="{{ '/' | relative_url }}"{% if active_section == "home" %} aria-current="page"{% endif %}>Home</a>
+    <a href="{{ '/articles/' | relative_url }}"{% if active_section == "articles" %} aria-current="page"{% endif %}>Articles</a>
+    <a href="{{ '/fiction.html' | relative_url }}"{% if active_section == "fiction" %} aria-current="page"{% endif %}>Fiction Hub</a>
+    <a href="{{ '/work-history.html' | relative_url }}"{% if active_section == "history" %} aria-current="page"{% endif %}>Work History</a>
+    <a href="{% if page.layout == 'article' %}{{ '/' | relative_url }}{% endif %}#contact"{% if active_section == "contact" %} aria-current="page"{% endif %}>Contact</a>
+  </nav>
+<div class="tools"><a class="iconlink" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/klimentdukovski" aria-label="LinkedIn"><svg><use href="#in"/></svg></a><a class="iconlink" aria-label="X" target="_blank" rel="noopener noreferrer" href="https://x.com/KlimentDuke"><svg><use href="#social"/></svg></a>
+<button id="theme" type="button" aria-label="Dark mode" aria-pressed="false"><svg><use href="#sun"/></svg><svg><use href="#crescent"/></svg></button>
+<button id="menu" aria-label="Toggle menu" aria-controls="nav" aria-expanded="false"><span></span><span></span></button></div>
+</div></header>

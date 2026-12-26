@@ -3,59 +3,32 @@ social_image: "/assets/images/social-fiction.png"
 title: "Fiction Hub"
 description: "Science-fiction books by Kliment Dukovski, including Titanomachia and the Flesh and Steel series."
 permalink: /fiction.html
+layout: portfolio
+section: fiction
 ---
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% include seo.html %}
-  <meta name="theme-color" content="#ffffff">
-  <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}?v={{ site.github.build_revision }}">
-  <script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.github.build_revision }}" defer></script>
-</head>
-<body data-page="fiction">
-  <a class="skip-link" href="#main-content">Skip to content</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="identity" href="/" aria-label="Kliment Dukovski home page">
-        <span class="avatar"><img src="assets/images/profile.png" alt="Kliment Dukovski" width="84" height="84"></span>
-        <span class="identity-copy"><strong>Kliment Dukovski</strong><span>Writer · Editor · Market Research</span></span>
-      </a>
-      <button class="menu-button" type="button" data-menu-button aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span></button>
-      <nav class="site-nav" id="site-navigation" data-menu aria-label="Primary navigation">
-        <a href="/" data-nav-page="about">Home</a>
-        <a href="/articles/" data-nav-page="articles">My Articles</a>
-        <a href="fiction.html" data-nav-page="fiction">Fiction Hub</a>
-        <a href="work-history.html" data-nav-page="work">Work History</a>
-        <a href="/#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <header class="page-hero">
-      <div class="container page-hero-inner">
-        <div>
-          <h1>Fiction Hub</h1>
-        </div>
-      </div>
-    </header>
-
-    <section class="section" aria-label="All books">
-      <div class="container">
-        {% include book-list.html show_world_cta=true %}
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>© <span data-current-year>{{ site.time | date: "%Y" }}</span> Kliment Dukovski</span>
-      <span><a href="/">Back to portfolio</a></span>
-    </div>
-  </footer>
-   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a5a2a0946bec4f4d86312fb2585818bd"}'></script><!-- End Cloudflare Web Analytics -->
-</body>
-</html>
+<div id="fiction" class="wrap page inner">
+<h1>Fiction Hub</h1><h2 class="series-title">Titanomachia</h2><div class="books">
+<article><a class="booklink" target="_blank" rel="noopener noreferrer" href="https://www.amazon.com/dp/B0HFPXQTRP"><img class="book" width="750" height="1200" src="{{ '/assets/images/mirror-moon.webp' | relative_url }}" alt="Mirror Moon on Amazon"></a><div><span class="eyebrow">Book one · 2026</span><h2>Mirror Moon</h2><p>Harris Ultor left the war behind to pay for his daughter’s treatment. Now a mining accident has put him in debt, and a lucrative offer could force him to break his promise to never take up arms again.</p><a class="link" target="_blank" rel="noopener noreferrer" href="https://www.amazon.com/dp/B0HFPXQTRP">View on Amazon</a></div></article>
+<article><a class="booklink" target="_blank" rel="noopener noreferrer" href="https://www.amazon.com/dp/B0HFP2WCBJ"><img class="book" width="750" height="1200" src="{{ '/assets/images/machinations-of-fate.webp' | relative_url }}" alt="Machinations of Fate on Amazon"></a><div><span class="eyebrow">Novelette · 2026</span><h2>Machinations of Fate</h2><p>A lender has sent a warship to repossess Captain Talia Daggett’s ship. A single job could clear her debts, if she can shake the warship long enough to take it.</p><a class="link" target="_blank" rel="noopener noreferrer" href="https://www.amazon.com/dp/B0HFP2WCBJ">View on Amazon</a></div></article>
+</div><a class="link" href="{{ '/titanomachia.html' | relative_url }}">Explore the world of Titanomachia</a>
+<section class="section steel"><h2>Flesh and Steel</h2>
+  <div id="series">
+    {% assign ordered_books = site.data.books | sort: "published" %}
+    {% for book in ordered_books %}
+      {% if book.series contains "Flesh and Steel" %}
+        <article>
+          <a class="booklink" href="{{ book.amazon_url | escape }}" target="_blank" rel="noopener noreferrer">
+            <img class="book" width="938" height="1500" alt="{{ book.cover_alt | escape }}" src="{{ book.cover | relative_url }}" loading="lazy">
+          </a>
+          <div>
+            <span class="when">{{ book.series | split: " · " | last | capitalize | escape }} · {{ book.year }}</span>
+            <h3>{{ book.title | escape }}</h3>
+            <p class="synopsis" id="synopsis-{{ book.slug }}">{{ book.description | escape }}</p>
+            <button type="button" class="more-book" aria-expanded="false" aria-controls="synopsis-{{ book.slug }}">… read more</button>
+            <a class="link" href="{{ book.amazon_url | escape }}" target="_blank" rel="noopener noreferrer">View on Amazon</a>
+          </div>
+        </article>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section></div>

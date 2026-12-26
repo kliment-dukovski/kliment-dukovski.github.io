@@ -1,29 +1,19 @@
-{% if include.limit %}
-  {% assign work_items = site.data.work_history | slice: 0, include.limit %}
-{% else %}
-  {% assign work_items = site.data.work_history %}
-{% endif %}
-
-<div class="work-list">
-  {% for item in work_items %}
-    <article class="work-card">
-      <div class="work-period">{{ item.period | escape }}</div>
-      <div>
-        <h3>{{ item.role | escape }}</h3>
-        <div class="work-company">{{ item.company | escape }}</div>
-      </div>
-      <div class="work-copy">
-        <p>{{ item.description | escape }}</p>
-        {% if item.links %}
-          <div class="inline-links">
-            {% for link in item.links %}
-              <a href="{{ link.url | escape }}"{% if link.external %} target="_blank" rel="noreferrer"{% endif %}>
-                {{ link.label | escape }}{% if link.external %} <span aria-hidden="true">↗</span>{% endif %}
-              </a>
-            {% endfor %}
-          </div>
-        {% endif %}
-      </div>
-    </article>
-  {% endfor %}
-</div>
+{% assign work_items = site.data.work_history %}
+{% if include.limit %}{% assign work_items = work_items | slice: 0, include.limit %}{% endif %}
+{% for item in work_items %}
+  {% assign short = site.data.portfolio.work[item.company] %}
+  {% assign destination = short.url | default: item.links.first.url %}
+  <article class="job">
+    <span class="when">{{ short.period | default: item.period | escape }}</span>
+    <div>
+      <h3>{{ short.role | default: item.role | escape }}</h3>
+      <strong>{{ item.company | escape }}</strong>
+    </div>
+    <div>
+      <p>{{ short.description | default: item.description | escape }}</p>
+      {% if destination %}
+        <a class="link" {% if destination contains '://' %}href="{{ destination | escape }}" target="_blank" rel="noopener noreferrer"{% else %}href="{{ destination | relative_url }}"{% endif %}>{{ short.label | default: item.links.first.label | escape }}</a>
+      {% endif %}
+    </div>
+  </article>
+{% endfor %}

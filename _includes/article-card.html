@@ -1,41 +1,18 @@
-<article class="article-card">
-
-  {% if include.post.image %}
-    <a
-      class="article-image-link"
-      href="{{ include.post.url | relative_url }}"
-      aria-label="Read {{ include.post.title | escape }}"
-    >
-      <img
-        class="article-image"
-        src="{{ include.post.image | relative_url }}"
-        alt="{{ include.post.image_alt | default: include.post.title | escape }}"
-        loading="lazy"
-        width="640"
-        height="400"
-      >
-    </a>
+{% assign story = include.post %}
+{% assign blurb = site.data.portfolio.articles[story.slug] | default: story.summary | default: story.description %}
+<article class="{% if include.featured %}feature{% else %}result{% endif %}"
+  {% unless include.featured %}data-keywords="{{ story.summary | escape }} {{ story.tags | join: ' ' | escape }} {{ story.category | escape }} {{ story.content_type | escape }}"{% if include.offpage %} hidden{% endif %}{% endunless %}>
+  {% if story.image %}
+    <img class="art" src="{{ story.image | relative_url }}" alt="{{ story.image_alt | default: story.title | escape }}" loading="lazy">
   {% endif %}
-
-  <div class="article-body">
-
-    <div class="eyebrow-row">
-      <time datetime="{{ include.post.date | date_to_xmlschema }}">
-        {{ include.post.date | date: "%B %-d, %Y" }}
-      </time>
-    </div>
-
-    <h3>
-      <a href="{{ include.post.url | relative_url }}">
-        {{ include.post.title | escape }}
-      </a>
-    </h3>
-
-    {% if include.post.summary %}
-      <p>
-        {{ include.post.summary | escape }}
-      </p>
+  <div>
+    <h3><a href="{{ story.url | relative_url }}">{{ story.title | escape }}</a></h3>
+    {% if blurb %}<p>{{ blurb | escape }}</p>{% endif %}
+    {% if include.featured %}
+      {% assign minutes = story.content | strip_html | number_of_words | plus: 219 | divided_by: 220 %}
+      <time datetime="PT{{ minutes }}M">{% if story.slug == 'fomo-app-review' %}Long read{% else %}{{ minutes }} min read{% endif %}</time>
+    {% else %}
+      <time datetime="{{ story.date | date_to_xmlschema }}">{{ story.date | date: "%b %-d, %Y" }}</time>
     {% endif %}
-
   </div>
 </article>

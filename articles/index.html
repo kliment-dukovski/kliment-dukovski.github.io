@@ -1,168 +1,24 @@
 ---
 social_image: "/assets/images/social-articles.png"
-title: My Articles
+title: Articles
 description: "Articles by Kliment Dukovski on cryptocurrency, investing, markets, stablecoins, personal finance, and emerging technology."
+layout: portfolio
+section: articles
 ---
-
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1"
-  >
-
-  {% include seo.html %}
-
-  <meta name="theme-color" content="#ffffff">
-
-  <link
-    rel="stylesheet"
-    href="{{ '/assets/css/styles.css' | relative_url }}?v={{ site.github.build_revision }}"
-  >
-
-  <script
-    src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.github.build_revision }}"
-    defer
-  ></script>
-</head>
-
-<body data-page="articles">
-  <a class="skip-link" href="#main-content">
-    Skip to content
-  </a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-
-      <a
-        class="identity"
-        href="{{ '/' | relative_url }}"
-        aria-label="Kliment Dukovski home page"
-      >
-        <span class="avatar">
-          <img
-            src="{{ '/assets/images/profile.png' | relative_url }}"
-            alt="Kliment Dukovski"
-            width="84"
-            height="84"
-          >
-        </span>
-
-        <span class="identity-copy">
-          <strong>Kliment Dukovski</strong>
-          <span>Writer · Editor · Market Research</span>
-        </span>
-      </a>
-
-      <button
-        class="menu-button"
-        type="button"
-        data-menu-button
-        aria-label="Open navigation"
-        aria-expanded="false"
-        aria-controls="site-navigation"
-      >
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav
-        class="site-nav"
-        id="site-navigation"
-        data-menu
-        aria-label="Primary navigation"
-      >
-        <a
-          href="{{ '/' | relative_url }}"
-          data-nav-page="about"
-        >
-          Home
-        </a>
-
-        <a
-          href="{{ '/articles/' | relative_url }}"
-          data-nav-page="articles"
-        >
-          My Articles
-        </a>
-
-        <a
-          href="{{ '/fiction.html' | relative_url }}"
-          data-nav-page="fiction"
-        >
-          Fiction Hub
-        </a>
-
-        <a
-          href="{{ '/work-history.html' | relative_url }}"
-          data-nav-page="work"
-        >
-          Work History
-        </a>
-
-        <a href="{{ '/#contact' | relative_url }}">
-          Contact
-        </a>
-
-      </nav>
-    </div>
-  </header>
-
-  <main id="main-content">
-
-    <header class="page-hero">
-      <div class="container page-hero-inner">
-
-        <div>
-          <h1>My Articles</h1>
-        </div>
-
-      </div>
-    </header>
-
-    <section class="section" aria-label="All articles">
-      <div class="container">
-        <div class="article-tools" data-article-tools>
-          <label class="article-search">
-            <span>Search articles</span>
-            <input type="search" data-article-search placeholder="Search by title, summary, or tag…" autocomplete="off">
-          </label>
-
-          <p class="article-results" data-article-results aria-live="polite"></p>
-        </div>
-
-        <div class="article-grid" data-article-grid>
-          {% for post in paginator.posts %}
-            {% include article-card.html post=post %}
-          {% endfor %}
-        </div>
-
-        <p class="empty-state" data-article-empty hidden>No articles match your search.</p>
-
-        <script type="application/json" id="article-index">
-          [
-            {% for post in site.posts %}
-              {
-                "title": {{ post.title | jsonify }},
-                "summary": {{ post.summary | default: post.description | jsonify }},
-                "category": {{ post.category | jsonify }},
-                "contentType": {{ post.content_type | default: "Article" | jsonify }},
-                "tags": {{ post.tags | jsonify }},
-                "date": {{ post.date | date_to_xmlschema | jsonify }},
-                "dateLabel": {{ post.date | date: "%B %-d, %Y" | jsonify }},
-                "publication": {{ post.publication | default: "Kliment Dukovski" | jsonify }},
-                "url": {{ post.url | relative_url | jsonify }},
-                "image": {{ post.image | relative_url | jsonify }},
-                "imageAlt": {{ post.image_alt | default: post.title | jsonify }}
-              }{% unless forloop.last %},{% endunless %}
-            {% endfor %}
-          ]
-        </script>
-
-        {% if paginator.total_pages > 1 %}
+<div id="articles" class="wrap page inner">
+  <div class="heading"><h1>Articles</h1><label class="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg><input aria-label="Search articles" id="query" placeholder="Search articles…" type="search"></label></div>
+  <div class="archive" id="archive">
+    {% assign page_size = paginator.per_page | default: site.posts.size %}
+    {% assign start = paginator.page | default: 1 | minus: 1 | times: page_size %}
+    {% assign finish = start | plus: page_size %}
+    {% for post in site.posts %}
+      {% assign offpage = false %}
+      {% if forloop.index0 < start or forloop.index0 >= finish %}{% assign offpage = true %}{% endif %}
+      {% include article-card.html post=post offpage=offpage %}
+    {% endfor %}
+  </div>
+  <p id="empty" role="status" hidden>No matching articles. <button class="link" id="clear">Clear search</button></p>
+  {% if paginator.total_pages > 1 %}
           <nav class="pagination" aria-label="Article archive pages">
 
             {% if paginator.previous_page %}
@@ -193,32 +49,10 @@ description: "Articles by Kliment Dukovski on cryptocurrency, investing, markets
 
           </nav>
         {% endif %}
-
-      </div>
-
-      {% unless paginator.page > 1 %}
-        <details class="archive-external-work" data-archive-external-work>
-          <summary class="container">Published elsewhere</summary>
-          {% include published-elsewhere.html %}
-        </details>
-      {% endunless %}
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>
-        © <span data-current-year>{{ site.time | date: "%Y" }}</span> Kliment Dukovski
-      </span>
-
-      <span>
-        <a href="{{ '/' | relative_url }}">
-          Back to portfolio
-        </a>
-      </span>
-    </div>
-  </footer>
-  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a5a2a0946bec4f4d86312fb2585818bd"}'></script><!-- End Cloudflare Web Analytics -->
-</body>
-</html>
+  {% unless paginator.page > 1 %}
+    <details class="elsewhere" id="published-elsewhere">
+      <summary>Published elsewhere</summary>
+      {% include published-elsewhere.html %}
+    </details>
+  {% endunless %}
+</div>

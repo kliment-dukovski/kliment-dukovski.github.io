@@ -17,93 +17,12 @@
     href="{{ '/assets/css/styles.css' | relative_url }}?v={{ site.github.build_revision }}"
   >
 
-  <script
-    src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.github.build_revision }}"
-    defer
-  ></script>
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio-header.css' | relative_url }}?v={{ site.github.build_revision }}">
+  <script src="{{ '/assets/js/portfolio.js' | relative_url }}?v={{ site.github.build_revision }}" defer></script>
 </head>
 
 <body data-page="articles">
-  <a class="skip-link" href="#main-content">
-    Skip to content
-  </a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-
-      <a
-        class="identity"
-        href="{{ '/' | relative_url }}"
-        aria-label="Kliment Dukovski home page"
-      >
-        <span class="avatar">
-          <img
-            src="{{ '/assets/images/profile.png' | relative_url }}"
-            alt="Kliment Dukovski"
-            width="84"
-            height="84"
-          >
-        </span>
-
-        <span class="identity-copy">
-          <strong>Kliment Dukovski</strong>
-          <span>Writer · Editor · Market Research</span>
-        </span>
-      </a>
-
-      <button
-        class="menu-button"
-        type="button"
-        data-menu-button
-        aria-label="Open navigation"
-        aria-expanded="false"
-        aria-controls="site-navigation"
-      >
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav
-        class="site-nav"
-        id="site-navigation"
-        data-menu
-        aria-label="Primary navigation"
-      >
-        <a
-          href="{{ '/' | relative_url }}"
-          data-nav-page="about"
-        >
-          Home
-        </a>
-
-        <a
-          href="{{ '/articles/' | relative_url }}"
-          data-nav-page="articles"
-        >
-          My Articles
-        </a>
-
-        <a
-          href="{{ '/fiction.html' | relative_url }}"
-          data-nav-page="fiction"
-        >
-          Fiction Hub
-        </a>
-
-        <a
-          href="{{ '/work-history.html' | relative_url }}"
-          data-nav-page="work"
-        >
-          Work History
-        </a>
-
-        <a href="{{ '/#contact' | relative_url }}">
-          Contact
-        </a>
-
-      </nav>
-    </div>
-  </header>
+  {% include portfolio-header.html %}
 
   <main id="main-content">
     <article class="article-page">
