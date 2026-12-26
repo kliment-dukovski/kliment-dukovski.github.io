@@ -107,13 +107,6 @@ description: "Articles by Kliment Dukovski on cryptocurrency, investing, markets
           Contact
         </a>
 
-        <a
-          href="{{ '/assets/files/Kliment-Dukovski-Resume.pdf' | relative_url }}"
-          download
-          aria-label="Download Kliment Dukovski résumé as a PDF"
-        >
-          Résumé
-        </a>
       </nav>
     </div>
   </header>
@@ -124,17 +117,8 @@ description: "Articles by Kliment Dukovski on cryptocurrency, investing, markets
       <div class="container page-hero-inner">
 
         <div>
-          <p class="section-label">
-            Writing archive
-          </p>
-
           <h1>My Articles</h1>
         </div>
-
-        <p class="page-intro">
-          Search by title or topic, or filter the archive by subject and content type.
-          Newest articles appear first.
-        </p>
 
       </div>
     </header>
@@ -147,49 +131,16 @@ description: "Articles by Kliment Dukovski on cryptocurrency, investing, markets
             <input type="search" data-article-search placeholder="Search by title, summary, or tag…" autocomplete="off">
           </label>
 
-          <div class="filter-group" aria-labelledby="topic-filter-label">
-            <span id="topic-filter-label">Topics</span>
-            <div class="filter-buttons" data-topic-filters></div>
-          </div>
-
-          <div class="filter-group" aria-labelledby="type-filter-label">
-            <span id="type-filter-label">Content type</span>
-            <div class="filter-buttons" data-type-filters></div>
-          </div>
-
           <p class="article-results" data-article-results aria-live="polite"></p>
         </div>
 
         <div class="article-grid" data-article-grid>
-          {% if paginator.page > 1 %}
-            {% for post in paginator.posts %}
-              {% include article-card.html post=post %}
-            {% endfor %}
-          {% else %}
-            {% for post in paginator.posts limit: 4 %}
-              {% include article-card.html post=post %}
-            {% endfor %}
-          {% endif %}
+          {% for post in paginator.posts %}
+            {% include article-card.html post=post %}
+          {% endfor %}
         </div>
 
-      </div>
-
-      {% unless paginator.page > 1 %}
-        <div class="archive-external-work" data-archive-external-work>
-          {% include published-elsewhere.html %}
-        </div>
-      {% endunless %}
-
-      <div class="container">
-        {% unless paginator.page > 1 %}
-          <div class="article-grid" data-article-continuation>
-            {% for post in paginator.posts offset: 4 %}
-              {% include article-card.html post=post %}
-            {% endfor %}
-          </div>
-        {% endunless %}
-
-        <p class="empty-state" data-article-empty hidden>No articles match those filters.</p>
+        <p class="empty-state" data-article-empty hidden>No articles match your search.</p>
 
         <script type="application/json" id="article-index">
           [
@@ -244,6 +195,13 @@ description: "Articles by Kliment Dukovski on cryptocurrency, investing, markets
         {% endif %}
 
       </div>
+
+      {% unless paginator.page > 1 %}
+        <details class="archive-external-work" data-archive-external-work>
+          <summary class="container">Published elsewhere</summary>
+          {% include published-elsewhere.html %}
+        </details>
+      {% endunless %}
     </section>
 
   </main>

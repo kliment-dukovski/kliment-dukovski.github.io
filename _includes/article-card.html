@@ -20,8 +20,6 @@
   <div class="article-body">
 
     <div class="eyebrow-row">
-      <span>{{ include.post.category | escape }}</span>
-
       <time datetime="{{ include.post.date | date_to_xmlschema }}">
         {{ include.post.date | date: "%B %-d, %Y" }}
       </time>
@@ -38,27 +36,6 @@
         {{ include.post.summary | escape }}
       </p>
     {% endif %}
-
-    {% if include.post.tags and include.post.tags != empty %}
-      <div class="tag-list" aria-label="Article topics">
-        {% for tag in include.post.tags limit: 1 %}
-          <a class="tag" href="{{ '/articles/' | relative_url }}?topic={{ tag | url_encode }}">{{ tag | escape }}</a>
-        {% endfor %}
-        {% if include.post.content_type %}
-          <a class="tag tag-type" href="{{ '/articles/' | relative_url }}?type={{ include.post.content_type | url_encode }}">{{ include.post.content_type | escape }}</a>
-        {% endif %}
-      </div>
-    {% endif %}
-
-    <div class="card-footer">
-      <span>
-        {{ include.post.publication | default: "Kliment Dukovski" | escape }}
-      </span>
-
-      <a href="{{ include.post.url | relative_url }}">
-        Read article <span aria-hidden="true">→</span>
-      </a>
-    </div>
 
   </div>
 </article>
