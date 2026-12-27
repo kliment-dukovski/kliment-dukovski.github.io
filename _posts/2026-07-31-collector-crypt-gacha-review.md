@@ -69,9 +69,9 @@ faq:
 
 Collector Crypt is the latest craze in the NFT space, but is it worth it? At first glance, the Collector Crypt gacha appears to have a positive expected value, especially as advertised on the site. However, independent on-chain analyses found that most wallets didn't finish ahead in realized cash, even though the platform generated substantial revenue.
 
-In this review, I've also included my first-hand Jupiter Gacha test (Jupiter Gacha uses Collector Crypt infrastructure), in which I spent \$225 across nine \$25 packs and received \$203.15 through instant buybacks, a \$21.85 loss. In this test, the cards’ combined insured value exceeded what I paid, but cashing out through instant buybacks still left me down.
-
 This Collector Crypt review explains how the gacha packs work, what “positive EV” actually measures, how much spending has been returned through instant buybacks, and whether the platform’s growth strengthens the investment case for CARDS.
+
+I've also included my first-hand Jupiter Gacha test (Jupiter Gacha uses Collector Crypt infrastructure), in which I spent \$225 across nine \$25 packs and received \$203.15 through instant buybacks, a \$21.85 loss. In this test, the cards’ combined insured value exceeded what I paid, but cashing out through instant buybacks still left me down.
 
 ## Quick verdict: Are Collector Crypt packs worth it?
 
