@@ -3,7 +3,7 @@ layout: article
 title: "How to Use Solana: The Complete Beginner Guide"
 seo_title: "How to Use Solana: Complete Beginner Guide"
 date: 2026-09-04
-last_modified_at: 2026-09-04
+last_modified_at: 2026-12-28
 category: "Solana"
 content_type: "Beginner Guide"
 featured: false
@@ -71,7 +71,7 @@ citations:
 
 <div class="solana-guide-body" markdown="1">
 
-To use Solana, you need a compatible wallet and a small amount of SOL to cover transaction fees, which typically cost less than $0.01.
+To use Solana, you need a compatible crypto wallet and a way to cover network fees. Most transfers cost a fraction of a cent, and some wallets let you use features without holding SOL if the provider sponsors the network fee or recovers it from another token.
 
 Once you create a wallet, you can buy or sell SOL and other tokens on the Solana blockchain. You can also send crypto to other wallets, stake your assets for passive income, or use decentralized finance (DeFi) applications for lending and borrowing, as well as trading perpetual futures. For fun, you can play Web3 games and open gacha packs featuring Pokémon and sports cards.
 
@@ -85,7 +85,7 @@ Using Solana is straightforward. Here’s how to get started:
 
 1. **Choose a Solana wallet.** Download it from the app store on mobile or install it as a browser extension. Popular Solana wallets include Jupiter, Solflare, Backpack, and Phantom.
 2. **Back up your wallet.** When you create a wallet, you receive a seed phrase (12 to 24 words). Keep it safe and offline, and never share it. Never take photos of your seed phrase or store it in an online file.
-3. **Add funds.** You need SOL to pay network fees, so either buy SOL directly in the wallet with a card, Apple Pay, or Google Pay, or send SOL to your wallet from an exchange.
+3. **Add funds.** Most transactions require SOL for network fees, unless the app sponsors the fee or offers a gasless payment option. You can buy SOL directly in the wallet with a card, Apple Pay, or Google Pay, or send SOL to your wallet from an exchange.
 4. **Connect only to verified applications.** For most of Solana’s use cases, such as sending and receiving funds, you don’t need to connect to applications. However, some actions, like trading perpetual futures, using Pokémon gacha machines, or lending and borrowing your funds, require you to connect your wallet to the app. Ensure the application is legit before connecting.
 5. **Double-check transaction details.** Before signing any transaction in your wallet, verify that the amount and wallet address are accurate.
 6. **Choose what to do next.** You can hold coins and tokens, stake, lend and borrow, play games, trade futures, and more.
@@ -94,24 +94,43 @@ Using Solana is straightforward. Here’s how to get started:
 
 ## What is Solana? {#what-is-solana}
 
-Solana is a decentralized blockchain network that processes transactions and runs apps without relying on a single company to maintain the blockchain ledger. Solana’s main selling point is fast transactions that settle in under a second and cost less than $0.01 per transaction. This means you can send money from one end of the world to another almost instantly for $0.01 per transaction, regardless of the amount transferred.
+Solana is a decentralized blockchain network that processes transactions and runs apps without relying on a single company to maintain the blockchain ledger. Solana’s main selling point is fast transactions that settle in under a second and cost less than $0.01 per transaction, meaning you can send money from one end of the world to another almost instantly for $0.01 per transaction, regardless of the amount transferred.
 
-To achieve this, Solana uses a combination of Proof-of-Stake and Proof-of-History. Think of the latter as a built-in clock that keeps all validator computers on the same schedule. With each tick, a record proves that something happened and when. Because validators share this cryptographic ordering of events, Solana can typically confirm transactions in under a second.
+To achieve this, Solana uses proof of stake to secure its network. On October 21, 2026, its mainnet switched from Tower BFT to Votor, the consensus component of [Alpenglow](https://solana.com/upgrades/alpenglow). Solana now targets 200-millisecond slots, with typical transaction finality of around 150 milliseconds under normal network conditions. For comparison, transaction finality with the Tower BFT consensus system was 12.8 seconds, a drop of over 98% with Alpenglow.
 
-While this has worked wonders for the Solana blockchain, over 98% of validators approved a major consensus upgrade called [Alpenglow](https://solana.com/upgrades/alpenglow). Alpenglow will replace Solana’s current Tower BFT consensus system and aims to reduce transaction finality from approximately 12.8 seconds to around 100–150 milliseconds. Alpenglow is planned to enter full mainnet in late 2026.
+Validators can now reach agreement much faster than under the previous consensus system. However, the total time a transaction takes to appear in your wallet or on an exchange can still exceed 150 milliseconds. Alpenglow's planned block propagation component, Rotor, which will replace Solana's existing Turbine protocol, has not yet been activated.
+
+<div class="info-box" markdown="1">
+
+### Is Solana quantum-resistant?
+
+Sufficiently powerful quantum computers in the future could threaten the digital signatures used to secure most blockchains, including Solana. Its developers are already preparing for that possibility and are preparing accordingly.
+
+Dean Little and the Blueshift team have been working on post-quantum tools, including:
+
+- [Winternitz signatures](https://learn.blueshift.gg/en/courses/winternitz-signatures-on-solana/introduction): Hash-based signatures designed to resist quantum attacks.
+- [Vector](https://github.com/blueshift-gg/vector): A mainnet program that lets Solana accounts use alternative signature schemes, including post-quantum signatures.
+- [STARKraft](https://starkraft.blueshift.gg/): A demonstration released on Solana devnet in December 2026 that lets users prove knowledge of a wallet seed without revealing it. This could support migration to new quantum-resistant keys if conventional signatures become unsafe.
+
+According to the [Solana Foundation](https://solana.com/news/solana-is-going-post-quantum), core developers are targeting February 2027 for post-quantum asset security on mainnet, with a target of the end of 2027 for post-quantum consensus.
+
+Solana is not yet fully quantum-resistant, but no publicly known quantum computer is powerful enough to break the cryptographic signatures it relies on. It's worth noting that quantum computing poses a threat not just to blockchains but also to traditional financial institutions, government systems, and critical infrastructure, including utilities.
+
+
+</div>
 
 Solana is already preparing for the future, enabling agentic payments (x402 transactions) and processing over $11 million in August 2026, [according to Solana's Head of Product Marketing](https://x.com/yo_itsmatt/status/2095105021574807589?s=20).
 
 <figure class="article-figure">
-  <img src="{{ '/assets/images/solana-guide/solana-guide-hero.png' | relative_url }}" alt="Solana website" width="2048" height="747" loading="lazy" decoding="async">
+  <img src="{{ '/assets/images/solana-guide/solana-guide-hero.png' | relative_url }}" alt="Solana website introducing its blockchain network" width="2048" height="747" loading="lazy" decoding="async">
   <figcaption>Solana</figcaption>
 </figure>
 
 Solana’s native coin is SOL, which is used to pay transaction fees and participate in staking. Staking means delegating your SOL to validators (computers that run the validator client software) to verify transactions and add them to the ledger. Users who stake their coins earn SOL rewards.
 
-To interact with the blockchain and the applications running on it, you need a wallet. The wallet is where you store your coins and tokens. Each wallet has a private key and a public key. Your public key is visible on the ledger, meaning anyone can see the assets you hold, and works as your receiving address. Your private key gives you control of your assets and lets you approve, or sign, transactions.
+To interact with the blockchain and the applications running on it, you need a wallet. The wallet is the user interface that gives you access to your coins and tokens recorded on the Solana blockchain. Each wallet account has a public key (address) and a private key. Your public address identifies your account and lets other users send assets to you, while your private key enables you to authorize (sign) transactions.
 
-Because the Solana blockchain ledger is public, everyone can see the transactions using a block explorer tool like [Solscan](https://solscan.io/) or [Orb](https://orbmarkets.io/).
+Because the Solana blockchain ledger is public, anyone can view transactions using a block explorer tool like [Solscan](https://solscan.io/) or [Orb](https://orbmarkets.io/).
 
 <figure class="article-figure article-figure--portrait">
   <img src="{{ '/assets/images/solana-guide/jupiter-wallet-app.png' | relative_url }}" alt="Jupiter Wallet app showing Solana assets" width="708" height="1243" loading="lazy" decoding="async">
@@ -122,9 +141,22 @@ Accounts are the main data unit on Solana. They're like digital filing cabinets.
 
 I’m mentioning token accounts because whenever you buy a new token you didn’t have before, for example BONK, JUP, or BP, you will notice that aside from the SOL you pay for transaction costs, there will be another amount of SOL you pay.
 
-This is the rent fee for the token account, which is a refundable storage deposit. Once you sell the token, you can close the rent account and get your SOL back. You can close your rent account in some wallets, like the Jupiter wallet, or by visiting dedicated sites like [Sol Incinerator](https://sol-incinerator.com/).
+This is the rent fee for the SPL (Solana Program Library) token account, which is a refundable storage deposit. Once you sell the token, you can close the rent account and get your SOL back. You can close your rent account in some wallets, like the Jupiter wallet, or by visiting dedicated sites like [Sol Incinerator](https://sol-incinerator.com/).
 
-Previously, the rent account required ~0.00204 SOL to open. With the September 2026 [validator software update](https://x.com/solana_devs/status/2083202768530223120?s=20), the rent deposit amount drops by 90%, from around $0.16 to less than $0.02.
+Previously, opening a rent account required ~0.00204 SOL. With Solana's validator software updates, [rent reduction](https://solana.com/upgrades/reduced-rent) is being introduced in five phases. The third phase went live on December 9, 2026, bringing the reduction to about 63% of the original rate. A standard token account now requires about 0.000754475 SOL. The goal is a 90% reduction in the rent deposit from around $0.16 to less than $0.02 once fully deployed.
+
+### How much does it cost to use Solana?
+
+| Action | Typical cost or fee |
+| --- | --- |
+| Basic transfer or transaction | 0.000005 SOL per signature, plus any priority fee |
+| Create a standard SPL token account | Approximately 0.000754475 SOL in refundable storage deposit |
+| Close an empty token account | Network transaction fee; the eligible deposit is returned |
+| Swap tokens | Network fee, routing or wallet fees, and possible price impact |
+| Stake SOL | Network fee, possible account deposit and validator commission on rewards |
+| Buy crypto with a card | Provider-dependent fees and exchange rate |
+
+Costs checked on December 26, 2026. The network fee remains payable when an executed transaction fails, even if no tokens are transferred. Some wallet features allow gasless transactions, but someone still has to pay the network fee. Token-2022 (Token Extension Program, basically upgraded SPL tokens with extra features) may require a larger storage deposit.
 
 <aside class="solana-guide-callout" aria-label="How the process of using Solana goes" markdown="1">
 
@@ -145,14 +177,14 @@ Because of its speed and low transaction costs, Solana is becoming a strong fina
 
 - **Transfer funds.** Send and receive stablecoins and other tokens and coins between wallets. Many crypto-native companies pay their employees in crypto.
 - **Borrow or lend assets.** DeFi applications like Jupiter and Kamino let users put crypto, such as SOL, as collateral and borrow USDC against it. Users can also deposit USDC to earn passive yield.
-- **Trade.** Solana platforms like Jupiter, Backpack, and Phantom offer leveraged perpetual futures and tokenized stock trading. Tokenized stocks can be traded 24/7, a feature not available on traditional stock trading platforms.
+- **Trade.** Solana platforms like Jupiter, Backpack, and Phantom offer leveraged perpetual futures and tokenized stock trading. Some tokenized securities offer extended or around-the-clock trading, depending on the issuer, venue and eligibility, a feature not available on traditional stock trading platforms.
 - **Play blockchain games.** Although Web3 games didn’t take off during previous cycles, some continue to build and improve their products, enabling players to earn rewards for their time played.
 - **NFTs and tokenized cards.** Tokenized Pokémon and sports cards are among the most popular products on Solana today, with [Collector Crypt celebrating](https://x.com/Collector_Crypt/status/2091958031017726050) crossing $1 billion in gross revenue in August 2026, a year after its launch. Users can open gacha packs with Pokémon cards, hold them, trade on the secondary marketplace, or sell them instantly at a lower price.
-- **Make payments with virtual cards.** Multiple projects on Solana offer virtual Visa cards you can load on your phone and use for real-world purchases. This is an excellent off-ramp tool that bypasses traditional bank transfers and other token-selling loops. Wallets like Jupiter, Phantom, and Solflare offer such cards, which use funds directly from the wallet.
+- **Make payments with virtual cards.** Multiple projects on Solana offer virtual Visa cards you can load on your phone and use for real-world purchases. This is an excellent off-ramp tool that bypasses traditional bank transfers and other token-selling loops. Wallets like Jupiter, Phantom, and Solflare offer such cards, which can use funds directly from the wallet.
 
 While these activities use the same network and wallet, each has different costs and risks.
 
-For example, trading perpetual futures incurs additional fees for borrowing funds from the platform to trade on leverage; gacha platforms advertise positive EV and buybacks of up to 85% of the opened card's value right away, but that’s not always the case, as it depends on the card you pull.
+For example, trading perpetual futures incurs additional fees for borrowing funds from the platform to trade on leverage; gacha platforms advertise positive EV and buybacks of up to 85% of the insured value of the opened card.
 
 | If you want to | Main risk to understand |
 |---|---|
@@ -168,9 +200,9 @@ For example, trading perpetual futures incurs additional fees for borrowing fund
 
 ## How to choose a Solana wallet {#choose-a-wallet}
 
-For holding assets and connecting to Solana applications, the top wallets are virtually identical. You can choose [Jupiter](https://jup.ag/wallet), [Solflare](https://www.solflare.com/download/), [Phantom](https://phantom.com/download), or [Backpack](https://backpack.app/), and there would be minimal differences for typical daily use.
+For holding assets and connecting to Solana applications, the top wallets are virtually identical for common tasks like sending and receiving tokens and hardware-wallet integrations. You can choose [Jupiter](https://jup.ag/wallet), [Solflare](https://www.solflare.com/download/), [Phantom](https://phantom.com/download), or [Backpack](https://backpack.app/), and the differences are minimal for typical daily use.
 
-However, users who want to make the most of their wallets should choose the one that best fits their needs.
+Users who want to make the most of their wallets should choose the one that best fits their needs.
 
 | Wallet | Best suited for | Platforms | Useful safety features | Extra features |
 |---|---|---|---|---|
@@ -210,7 +242,7 @@ Now that you’ve chosen your wallet, let’s walk through the setup process:
   <img src="{{ '/assets/images/solana-guide/jupiter-wallet-create-account.png' | relative_url }}" alt="Create a new wallet in Jupiter Wallet" width="773" height="942" loading="lazy" decoding="async">
 </figure>
 
-3. **Write down your seed phrase on paper and keep it secure.** Don’t take screenshots or copy it into another file on your computer. You can also create a wallet with a Gmail account, but this option is limited to one wallet. Proceed to name your wallet to indicate what it’s for.
+3. **Write down your seed phrase on paper and keep it secure.** Don’t take screenshots or copy it into another file on your computer. You can also create a wallet with a Gmail account, but this option is limited to one wallet. Name your wallet to indicate what it’s for.
 {: start="3"}
 
 <figure class="article-figure article-figure--compact">
@@ -223,19 +255,19 @@ Now that you’ve chosen your wallet, let’s walk through the setup process:
 
 Every wallet has a public address. This is the address you use to receive funds, similar to a bank account number in traditional banking.
 
-A seed phrase, also known as a recovery phrase, gives you access to your wallet. It’s similar to your traditional bank account password and 2FA token. Keep your seed phrase safe and never share it with anyone. If you lose your computer or phone, or need to reinstall your wallet app, you’ll need to enter your seed phrase to unlock your wallet.
+A seed phrase, also known as a recovery phrase, gives you access to your wallet. It’s similar to your traditional bank account password and 2FA token. Keep your seed phrase offline and safe and never share it with anyone. If you lose your computer or phone, or need to reinstall your wallet app, you’ll need to enter your seed phrase to unlock your wallet.
 
 <aside class="solana-guide-callout solana-guide-callout--warning" aria-label="Five tips to boost your wallet security" markdown="1">
 
 ### 5 tips to boost your wallet security
 
 - **Grab a hardware wallet such as Ledger or Trezor.** These USB-like devices (some resemble mini e-readers) generate the seed phrase directly on the device, keeping it offline and encrypted. Approving transactions on a hardware wallet requires a physical button press, making it difficult for hackers and scammers to drain your wallet even if your computer is compromised.
-- **Connect your hardware wallet to your hot wallet,** then use the hot wallet’s interface to access Solana applications. Do not enter your hardware wallet’s seed phrase into your hot wallet. In the hot wallet’s settings, select “Add new wallet” and choose the “Hardware Wallet” option.
+- **Connect your hardware wallet to your hot wallet,** then use the hot wallet’s interface to access Solana applications. Do not enter your hardware wallet’s seed phrase into your hot wallet. In the hot wallet’s settings, select “Add new wallet” and choose the “Hardware Wallet” option. Note: not all hardware wallets are supported by all hot wallets. Check your exact device model, browser, and wallet version before purchase.
 - **A hardware wallet alone can’t protect you from phishing scams.** These are well-crafted emails or messages (sometimes even physical letters) that direct you to a fake website for a legitimate service, such as Coinbase Exchange or Ledger. They ask you to enter your seed phrase and claim there is a hack, that your assets are compromised, or tell similar urgent stories to prompt you to act quickly.
 - **Never type your seed phrase online.** If someone asks for your seed phrase, they are trying to scam you. Never give your seed phrase to anyone. Once a scammer has your seed phrase, they can drain your wallet even without access to your hardware wallet.
-- **Beware of phishing and scams.** If you visit a project’s Discord or ask something on a project’s social media, you’ll get flooded with unsolicited DMs and messages from users claiming they want to help you. They always send you a link to open, which leads to a scam website. They ask you to connect your wallet and sign a transaction. DON’T DO IT. It will instantly drain your wallet. Never connect your wallet or sign transactions unless you’re 100% sure the site is legit. For extra caution, create a “burner” wallet, which is a hot wallet you use to test sites, and fund it with a small amount of SOL to cover transaction costs.
+- **Beware of phishing and scams.** If you visit a project’s Discord or ask something on a project’s social media, you’ll get flooded with unsolicited DMs and messages from users claiming they want to help you. They always send you a link to open, which leads to a scam website. They ask you to connect your wallet and sign a transaction. DON’T DO IT. Signing a fraudulent transaction will instantly drain your wallet. Never connect your wallet or sign transactions unless you’re 100% sure the site is legit. For extra caution, create a “burner” wallet, which is a hot wallet you use to test sites, and fund it with a small amount of SOL to cover transaction costs.
 
-**Extra tip:** Transport companies that handle hardware wallets [have been breached before](https://www.theblock.co/news/business/2026-01-05-ledger-customers-data-leak-payment-processor-384275). To keep hackers and criminals from finding your physical address, order your device to a cargo company’s address and pick up the package yourself.
+**Extra tip:** Third-party e-commerce partners that handle hardware wallets [have been breached before](https://www.theblock.co/news/business/2026-01-05-ledger-customers-data-leak-payment-processor-384275). To keep hackers and criminals from finding your physical address, order your device to a cargo company’s address and pick up the package yourself.
 
 </aside>
 
@@ -252,7 +284,7 @@ Here’s how to fund your Solana wallet using Jupiter:
 1. **Open your Jupiter Wallet** and select “Buy” from the four options in the Web wallet, or select “Deposit” if you’re using the Jupiter mobile app.
 
 <figure class="article-figure article-figure--compact">
-  <img src="{{ '/assets/images/solana-guide/jupiter-wallet-actions.png' | relative_url }}" alt="Jupiter Wallet actions" width="692" height="357" loading="lazy" decoding="async">
+  <img src="{{ '/assets/images/solana-guide/jupiter-wallet-actions.png' | relative_url }}" alt="Jupiter Wallet interface showing wallet funding and transaction actions" width="692" height="357" loading="lazy" decoding="async">
 </figure>
 
 2. **Scroll until you find** the “Buy crypto with local currencies” option if you’re using the Web wallet, or select “Buy with card” in the mobile app.
@@ -316,7 +348,7 @@ If you already hold SOL on a crypto exchange like Coinbase or Binance, here’s 
   <img src="{{ '/assets/images/solana-guide/binance-sol-withdrawal.png' | relative_url }}" alt="Withdraw SOL from Binance using the Solana network" width="1020" height="933" loading="lazy" decoding="async">
 </figure>
 
-Your funds should typically arrive within seconds unless there’s network congestion or exchange-related issues.
+Your funds should arrive within seconds unless there’s network congestion or an exchange-related issue.
 
 **Note:** You can test the transfer with a smaller amount before sending the rest, just in case.
 
@@ -343,15 +375,19 @@ In the past, bridging assets between blockchains required visiting a specialized
 
 Here’s how to fund your Solana wallet via its integrated bridge:
 
-1. **Open your Jupiter wallet** and select “Receive”.
-2. **Select the network** from the dropdown list. Supported networks vary by wallet.
+Jupiter provides [Universal Deposit and Bridge & Swap](https://jup.ag/deposit) for moving supported assets into Solana. Universal Deposit supports Solana, Ethereum, Base, Arbitrum, Sui, BNB Chain, and Robinhood Chain.
+
+1. **Open Jupiter's official Deposit page** or its funding interface in your wallet.
+2. **Select Universal Deposit or Bridge & Swap**, depending on the source network and token.
+3. **Select the source chain and asset**, the Solana destination asset, and the amount. Check the destination wallet address.
+4. **Review the available route**, fees, expected output, and minimum deposit before confirming the transaction.
+
+Supported tokens and receiving assets depend on the route. Do not send an unsupported asset to a deposit address, and do not assume that a transfer from Bitcoin will always produce WBTC on Solana.
 
 <figure class="article-figure article-figure--compact">
-  <img src="{{ '/assets/images/solana-guide/jupiter-wallet-network-selector.png' | relative_url }}" alt="Select a network in Jupiter Wallet" width="252" height="443" loading="lazy" decoding="async">
+  <img src="{{ '/assets/images/solana-guide/jupiter-wallet-network-selector.png' | relative_url }}" alt="Select a network in Jupiter's Deposit page and your receiving token" width="252" height="443" loading="lazy" decoding="async">
 </figure>
 
-3. **Copy the address** on the selected blockchain (say Ethereum).
-4. **Use the copied address** as the recipient. You may be limited in which assets you can send. For example, the Jupiter wallet only supports USDC transfers between blockchains, so you’ll need to swap your ETH for USDC to bridge to Solana.
 {: start="3"}
 
 If you want to bridge assets that aren’t supported in your wallet, you can use [Portal Bridge](https://portalbridge.com/). The process is similar: connect your two wallets from different blockchains through the Portal Bridge website and select the amount to transfer. On the receiving end, you typically get a wrapped version of the asset (for example, WBTC if you move Bitcoin to Solana), which you can swap for SOL directly in your wallet.
@@ -375,7 +411,7 @@ If you want to bridge assets that aren’t supported in your wallet, you can use
 
 ## How to send and receive crypto on Solana {#send-and-receive}
 
-Solana’s advantage over traditional banking is its speed. You can send funds from your Solana wallet to friends and family wallets worldwide within seconds.
+Solana’s advantage over traditional banking is its speed. You can send funds from your Solana wallet to friends' and family's wallets worldwide within seconds.
 
 To receive crypto, open your wallet and select “Receive.” Copy your wallet’s public address and send it to the person paying you.
 
@@ -400,20 +436,24 @@ Swapping Solana tokens is fast, cheap, and straightforward. You can do it direct
   <img src="{{ '/assets/images/solana-guide/jupiter-wallet-swap.png' | relative_url }}" alt="Swap tokens in Jupiter Wallet" width="693" height="373" loading="lazy" decoding="async">
 </figure>
 
-2. **Select the tokens you want to swap.** If a token is not in the list, start typing its name and select it from the list.
+2. **Select the tokens you want to swap.** If a token is not in the list, start typing its name and select it from the list. For better security, get the token's mint address from the project's official documentation or a trusted explorer, then paste it into the token selector. Ensure you verify the token before buying it.
 {: start="2"}
 
 <figure class="article-figure article-figure--compact">
-  <img src="{{ '/assets/images/solana-guide/jupiter-token-swap-details.png' | relative_url }}" alt="Jupiter token swap details" width="778" height="790" loading="lazy" decoding="async">
+  <img src="{{ '/assets/images/solana-guide/jupiter-token-swap-details.png' | relative_url }}" alt="Jupiter swap preview showing the input and expected output tokens" width="778" height="790" loading="lazy" decoding="async">
 </figure>
 
 3. **Enter the number of tokens you wish to spend.** The app will automatically show how many tokens you will receive based on the current exchange rate.
-4. **Review the transaction** in the wallet pop-up and confirm it.
+4. **Review the transaction** in the wallet pop-up, including how many tokens you receive as well as the fees you pay, and confirm it.
 {: start="3"}
 
-
-
 Some wallets may charge higher fees within their app. In that case, visit [Jupiter Swap](https://jup.ag/), connect your wallet, and repeat the process. See how many tokens you would receive for the same amount, then complete the transaction at the best rate.
+
+| Wallet | Swap fees |
+| --- | --- |
+| Jupiter Wallet | No separate wallet markup; underlying route and network costs may apply |
+| Phantom | 0.85% on most swaps, plus network costs; exceptions apply |
+| Backpack | Fees can vary by quote and connected-account tier; check the transaction preview |
 
 <aside class="solana-guide-callout solana-guide-callout--warning" aria-label="How to verify a Solana token before buying it" markdown="1">
 
@@ -437,7 +477,7 @@ Tokenized stocks are onchain assets that represent traditional shares, often at 
 
 The main idea behind tokenizing real-world assets is that they settle instantly and can be traded 24/7 without an intermediary. This also gives traders worldwide access to assets they might otherwise be restricted from buying because of their country of residence.
 
-One of the best features of tokenized stocks is that they can be used on Solana’s DeFi platforms as collateral, lent, or looped to earn passive yield. This allows a user in Argentina to buy tokenized SpaceX stock, place it as collateral on Kamino or Jupiter Offerbook, take a stablecoin loan, and buy Bitcoin, all within minutes without waiting on brokers and custodians for settlement.
+One of the best features of tokenized stocks is that some of them can be used on Solana’s DeFi platforms as collateral, lent, or looped to earn passive yield. This allows a user in Argentina to buy tokenized SpaceX stock, place it as collateral on Kamino or Jupiter Offerbook, take a stablecoin loan, and buy Bitcoin, all within minutes without waiting on brokers and custodians for settlement.
 
 But before you buy tokenized stocks, identify what backs the token, who issued it, what rights ownership entails, how dividends are handled, and whether the product is legally available.
 
@@ -447,7 +487,9 @@ Several tokenized stock issuers operate on Solana, including xStocks, Ondo, Back
 
 Each of these stocks has a distinct ticker symbol on the Solana blockchain and different ownership rights. For example, when buying an [xStock tokenized stock](https://docs.xstocks.fi/docs/frequently-asked-questions), you hold a tracker certificate that provides exposure to the underlying asset. Dividends are reinvested into additional units of the same stock.
 
-On the other hand, when buying tokenized stocks issued by Backpack, you own real US stocks and ETFs, held as "security entitlements" under New York UCC Article 8. These are not CFDs, SPV interests, structured products, synthetic derivatives, or tokenized wrappers.
+On the other hand, when buying [tokenized stocks issued by Backpack](https://wallet.backpack.exchange/tokenized-stocks), you own real US stocks and ETFs, held as "security entitlements" under New York UCC Article 8. These are not CFDs, SPV interests, structured products, synthetic derivatives, or tokenized wrappers. You can redeem Backpack-issued tokenized securities for shares credited to an eligible Backpack Exchange account.
+
+Securitize offers tokenized stocks with extended trading hours and is working toward 24/7 trading. Availability depends on the issuer, market, jurisdiction and account eligibility.
 
 </aside>
 
@@ -484,7 +526,7 @@ To sell your tokenized stocks, repeat the process.
 
 Staking SOL means delegating your coins to a validator that helps operate the Solana blockchain. Validators earn SOL through inflation, priority fees from users who pay extra to have their transactions processed first, and MEV rewards when users tip validators.
 
-The newly minted SOL is distributed among stakers, making it [a solid passive-income option]({{ '/articles/best-solana-passive-income/' | relative_url }}) for long-term holders. However, to earn rewards, validators must vote correctly on blocks and remain online consistently. That's why staking with reputable validators matters.
+The newly minted SOL is often distributed among stakers, making it [a solid passive-income option]({{ '/articles/best-solana-passive-income/' | relative_url }}) for long-term holders. However, to earn rewards, validators must vote correctly on blocks and remain online consistently. That's why staking with reputable validators matters.
 
 Here’s how to stake Solana:
 
@@ -492,7 +534,7 @@ Here’s how to stake Solana:
 2. **Select SOL in your wallet,** then select “Stake”.
 
 <figure class="article-figure article-figure--compact">
-  <img src="{{ '/assets/images/solana-guide/solflare-wallet-staking.png' | relative_url }}" alt="Stake SOL in Solflare Wallet" width="655" height="305" loading="lazy" decoding="async">
+  <img src="{{ '/assets/images/solana-guide/solflare-wallet-staking.png' | relative_url }}" alt="Solflare staking screen for delegating SOL" width="655" height="305" loading="lazy" decoding="async">
 </figure>
 
 3. **Choose your validator.** These three wallets operate their own reputable validators. You can also choose other validators such as Jupiter, Jito, Marinade, and Helius, as well as Kraken and Coinbase.
@@ -527,25 +569,25 @@ Now that you know how to swap Solana tokens, swap any token you want for the LST
   <figcaption>SOL to LST swap | Solflare wallet</figcaption>
 </figure>
 
-**Advantages of liquid staking:** There’s no unstaking period like in native staking. You can swap your LST back to SOL whenever you want. Moreover, you can use your LST as collateral in DeFi apps and borrow against it if you need instant liquidity without selling your coins.
+**Advantages of liquid staking:** There’s no unstaking period like in native staking. You can swap your LST back to SOL whenever you want. You can also use your LST as collateral in DeFi apps and borrow against it for instant liquidity without selling your coins.
 
 </aside>
 
 ### Risks of Solana staking
 
-The main risk of native staking is SOL’s value declining. If you buy SOL at $100 apiece and it drops to $80, a 5% APY won’t make up the difference.
+The main risk of native staking is a decline in SOL’s value. If you buy SOL at $100 apiece and it drops to $80, a 5% APY won’t make up the difference.
 
 Native staking has another downside: Solana's one-epoch (about two days) unstaking period. If you need fast liquidity, holding LSTs is usually the better option.
 
-Liquid staking is not without risk, though. The LST’s smart contract could be exploited. Multiple [security firms have audited](https://www.solana-program.com/docs/stake-pool#security-audits) the smart contract, which is a plus, but there are no guarantees.
+Liquid staking is not without risk, though. The LST’s smart contract could be exploited. Multiple [security firms have audited](https://www.solana-program.com/docs/stake-pool#security-audits) the smart contract, which is a plus, but it doesn't guarantee safety.
 
 ## How Solana lending and borrowing work {#lending-and-borrowing}
 
 <p class="solana-guide-skill"><span>Skill level</span><strong>Beginner to advanced</strong></p>
 
-Solana lending protocols let users supply assets to a shared market and earn interest from borrowers. Borrowers must provide assets as collateral, which pays the lending APY and protects lenders. If the collateral’s value drops below a certain threshold, the position is liquidated.
+Solana lending protocols let users supply assets to a shared market and earn interest from borrowers. Borrowers pay interest on their loans, which is generally the main source of yield for lenders. Some protocols provide additional incentives, but these are often short-term. Borrowers must also provide collateral, which helps protect lenders against defaults. If the collateral value drops beyond a certain threshold, the position can be liquidated.
 
-In traditional finance, your bank holds your money, institutions set rates, and geographical limits and limited hours apply. With blockchain-based financial services, those limits don't exist; you control your assets, markets operate 24/7 globally, and supply and demand set the rates.
+In traditional finance, your bank holds your money, institutions set rates, and geographical limits and limited hours apply. With blockchain-based financial services, those limits don't exist; you control your assets, markets operate 24/7 globally, and supply and demand set the rates. However, regional rules apply, and citizens in some countries may be restricted from accessing all DeFi features.
 
 These financial services are known as Decentralized Finance (DeFi). You can access them via the web or mobile apps and connect your wallet to start interacting.
 
@@ -565,7 +607,7 @@ These financial services are known as Decentralized Finance (DeFi). You can acce
 
 Suppose a user deposits $1,000 in collateral and borrows $400. The LTV is 40%. If the collateral value falls to $600 while the debt remains at $400, the LTV rises to about 66.7%. Depending on the platform’s liquidation threshold for each asset, the position may be close to liquidation.
 
-The two largest DeFi protocols on Solana, Kamino and Jupiter, each have a total value locked (TVL) of over $1 billion as of September 2026, according to [DefiLlama data](https://defillama.com/protocols/lending/solana).
+The two largest DeFi protocols on Solana, Kamino and Jupiter, each have a total value locked (TVL) of close to $1 billion as of December 2026, according to [DefiLlama data](https://defillama.com/protocols/lending/solana).
 
 Here’s how to lend and borrow on Jupiter:
 
@@ -575,7 +617,7 @@ Here’s how to lend and borrow on Jupiter:
 4. Approve the transaction.
 
 <figure class="article-figure">
-  <img src="{{ '/assets/images/solana-guide/jupiter-lend-overview.png' | relative_url }}" alt="Jupiter Lend platform" width="2048" height="747" loading="lazy" decoding="async">
+  <img src="{{ '/assets/images/solana-guide/jupiter-lend-overview.png' | relative_url }}" alt="Jupiter Lend interface showing available lending assets" width="2048" height="747" loading="lazy" decoding="async">
 </figure>
 
 5. Your USDC is now locked on Jupiter Lend’s platform and earns a variable APY based on the current market rate.
@@ -607,9 +649,11 @@ If you’re looking to borrow assets against your tokens, here’s how to do it:
 
 <aside class="solana-guide-callout solana-guide-callout--warning" aria-label="Jupiter Offerbook" markdown="1">
 
-Both Jupiter and Kamino let you deposit mostly stablecoins and major coins like Solana and Bitcoin as collateral. But there’s a way to use any Solana coin as collateral on Solana using [Jupiter Offerbook](https://offerbook.jup.ag/borrow).
+Both Jupiter and Kamino let you deposit mostly stablecoins and major coins like Solana and Bitcoin as collateral. But there’s a way to use most Solana coins as collateral on Solana using [Jupiter Offerbook](https://offerbook.jup.ag/borrow).
 
-Here's how it works: you select any Solana coin in your wallet as collateral, set the USDC amount you want to borrow, and set the LTV, APY, and loan term. These are typically short-term loans of up to 30 days because of the risk involved.
+Jupiter Offerbook is a peer-to-peer, fixed-rate lending market that supports eligible verified Solana tokens, tokenized real-world assets, and whitelisted NFT collections. Loans have agreed terms of 1 to 30 days and do not use price-based liquidations. However, if the loan remains unpaid at maturity, the lender can claim the collateral. Offers depend on the availability of a counterparty.
+
+Here's how it works: you select an eligible Solana coin in your wallet as collateral, set the USDC amount you want to borrow, and set the LTV, APY, and loan term. These are typically short-term loans of up to 30 days because of the risk involved.
 
 However, this is slightly advanced, and beginners shouldn’t use it until they fully understand what they are doing.
 
@@ -619,17 +663,17 @@ However, this is slightly advanced, and beginners shouldn’t use it until they 
 
 While lending is a solid way to earn passive income on your assets, and borrowing can be a great way to get instant liquidity without selling your assets, there are still risks you should consider.
 
-If you’re borrowing assets against your collateral, the value of that collateral could drop if the price of the asset falls, which could lead to liquidation.
+If you’re borrowing assets against your collateral, the collateral's value could drop if the asset's price falls, which could lead to liquidation.
 
-Moreover, once you deposit funds into a DeFi platform, you deposit them into the protocol’s smart contract and rely on its security measures. The platform may have smart contract risks, and an exploit could steal your assets.
+Moreover, once you deposit funds into a DeFi platform, you're putting them into the protocol’s smart contract and relying on its security measures. The platform may have smart contract risks, and an exploit could steal your assets.
 
-One such exploit happened in April 2026, when [North Korean hackers stole over $285 million](https://www.trmlabs.com/resources/blog/north-korean-hackers-attack-drift-protocol-in-285-million-heist) from Drift Exchange, a perpetuals trading platform on Solana. In the Drift Exchange case, the attackers used social engineering to access user funds. Still, the point is that something like this could happen.
+One such exploit happened in April 2026, when [North Korean hackers stole over $285 million](https://www.trmlabs.com/resources/blog/north-korean-hackers-attack-drift-protocol-in-285-million-heist) from Drift Exchange, a perpetuals trading platform on Solana. In the Drift Exchange case, the attackers used social engineering to access user funds. Still, this shows that something like this could happen.
 
 ## How to trade perpetual futures on Solana {#perpetual-futures}
 
 <p class="solana-guide-skill"><span>Skill level</span><strong>Advanced to expert</strong></p>
 
-Perpetual futures, also called “perps,” are derivative contracts that allow traders to take leveraged bets on the price of an underlying asset (Bitcoin, Solana, SpaceX stock, etc.) without owning the asset. Unlike traditional futures traded at stock brokers, perpetual futures don’t have an expiration date, so a trader can hold an open position indefinitely.
+Perpetual futures, also called “perps,” are derivative contracts that let traders take leveraged bets on the price of an underlying asset (Bitcoin, Solana, SpaceX stock, etc.) without owning it. Unlike traditional futures traded through stock brokers, perpetual futures don’t have an expiration date, so traders can hold an open position indefinitely.
 
 Traders can take long and short positions and use leverage to maximize potential gains. Most platforms offer up to 20x leverage, while some offer up to 500x. Keep in mind that leverage is a double-edged sword. It magnifies both profits and losses.
 
@@ -652,12 +696,12 @@ You own 0.0125 BTC. If the price reaches $83,000, your 0.0125 BTC is worth $1,03
 
 There are several popular perpetual futures trading platforms on Solana, including:
 
-- [Jupiter Perps](https://jup.ag/perps/long/SOL-SOL)
-- [Backpack Exchange](https://backpack.exchange/)
-- [Phoenix Trade](https://www.phoenix.trade/)
-- [Phantom Perps](https://trade.phantom.com/perps/BTC) (using Hyperliquid infra)
-- [Axiom](https://axiom.trade/)
-
+| Interface | Where positions execute | Fee types |
+| --- | --- | --- |
+| [Jupiter Perps](https://jup.ag/perps/long/SOL-SOL) | Solana-native protocol | Trading, borrowing and network costs |
+| [Phoenix Trade](https://www.phoenix.trade/) | Solana onchain order book | Maker/taker fees and funding |
+| [Phantom Perps](https://trade.phantom.com/perps/BTC) (using Hyperliquid infra) | Hyperliquid; separate perps balance | Venue/interface fees and funding |
+| [Backpack Exchange](https://backpack.exchange/) | Centralized exchange | Maker/taker fees and funding |
 
 ### Perpetual futures risks
 
@@ -675,7 +719,7 @@ For example, if a YES contract on a certain event costs $0.80, the market thinks
 
 If the event settles at NO, the contracts expire worthless, and the user loses their bet. However, users can sell their contracts before the event concludes if liquidity is available. For example, a user buys a NO contract for $0.30, but the likelihood of the event resolving with a NO has increased over time. The user can sell their contracts at the higher price, let’s say $0.50, and pocket the difference.
 
-**Note:** Partial position sales aren’t supported on all platforms. If you’re looking to sell, you’ll have to sell all of your contracts for that event. In addition to the contract price, there’s a fee for buying contracts that varies by market.
+**Note:** Partial position sales aren’t supported on all platforms. If you’re looking to sell, you’ll have to sell all of your contracts for that event. In addition to the contract price, there’s a market-specific fee for buying contracts.
 
 Here’s what Solana prediction markets actually look like:
 
@@ -688,7 +732,7 @@ Here’s what Solana prediction markets actually look like:
 </figure>
 
 4. **Enter the amount of USDC** you wish to bet and select Yes or No for the event; in our case, the event is the Tennis player who will win the 2026 Men’s US Open.
-5. **If you select Yes** for Carlos Alcaraz winning the event, you pay $0.31 per contract. If you select No, you pay $0.71 per contract.
+5. **If you select Yes** for Carlos Alcaraz to win the event, you pay $0.31 per contract. If you select No, you pay $0.71 per contract.
 6. **Confirm the transaction** in your wallet and wait for the event to resolve.
 7. **You can sell your position** before the event resolves, as long as there’s enough liquidity.
 8. **When the event resolves** and you still hold the contracts, you either win or lose. If you win, claim your profit from your account.
@@ -698,32 +742,32 @@ Prediction markets are among the largest betting activities in the crypto space,
 
 Popular prediction markets on Solana:
 
-- [Jupiter Predictions](https://jup.ag/prediction)
-- [Kalshi](https://kalshi.com/)
-- [Phantom](https://phantom.com/prediction-markets)
-- [World.xyz](http://world.xyz)
-- [Pascal](https://app.pascal.trade/)
-- [Axiom](https://axiom.trade/)
+| Interface | Execution venue | Costs and eligibility |
+| --- | --- | --- |
+| [Jupiter Predictions](https://jup.ag/prediction) | Kalshi or Polymarket upstream markets; USDC settlement | Upstream fee plus matching Jupiter fee; regional restrictions |
+| [Phantom](https://phantom.com/prediction-markets) | Kalshi for eligible US users; World Prediction Markets for eligible international users | Fee and funding method vary; check the specific product |
+| [Pascal](https://app.pascal.trade/) | Solana collateral and settlement, offchain order matching | Check fees and order-book liquidity |
+| [World.xyz](http://world.xyz) | Non-custodial, dealer-style, on-chain prediction market on Solana | Embedded sspreads (~2% and 3%) |
 
-### Prediction markets on Solana risks
+### Prediction market risks on Solana
 
 If your contracts end up on the wrong side of the event settlement, they expire worthless, and you lose all the money you spent on them.
 
 Beyond potentially losing your entire position, other risks include low liquidity, which means you may not be able to sell your contracts before the event concludes; settlement delays and source disputes; and regulatory restrictions.
 
-Sometimes you may correctly predict an event but still lose because the market specified a different date, measurement, source, or condition. For example, in July 2026, a [bet on Polymarket](https://finance.yahoo.com/markets/crypto/articles/traders-sue-polymarket-over-no-113451825.html) that Michael Saylor’s Strategy would sell Bitcoin by May 31 was disclosed in a June 1 SEC filing, which came a day after the prediction contract deadline. Polymarket later added a note that the confirmation came outside the market’s timeframe and didn’t qualify, resolving the contract to No even though, in reality, it was a Yes.
+Sometimes you may correctly predict an event but still lose because the market specified a different date, measurement, source, or condition. For example, in July 2026, a [bet on Polymarket](https://finance.yahoo.com/markets/crypto/articles/traders-sue-polymarket-over-no-113451825.html) that Michael Saylor’s Strategy would sell Bitcoin by May 31 was disclosed in a June 1 SEC filing, which came a day after the prediction contract deadline. Polymarket later noted that the confirmation came outside the market’s timeframe and didn’t qualify, resolving the contract to No even though, in reality, it was a Yes.
 
 Additionally, prediction markets aren’t regulated globally, so they may not be available in all countries.
 
 ## Games, NFTs, collectibles, and gacha {#games-nfts-and-gacha}
 
-Since its inception, the Solana blockchain has hosted many projects, including Web3 games, NFT collections, and, recently, tokenized collectibles such as Pokémon cards via Collectors Crypt.
+Since its inception, the Solana blockchain has hosted many projects, including Web3 games, NFT collections, and, recently, tokenized collectibles such as Pokémon cards via Collector Crypt.
 
 ### Web3 games on Solana
 
-The main idea behind Web3 games is owning your assets. For example, you buy a spaceship or a virtual character in a Solana game and use them in-game. You earn experience, level up, and modify various features by equipping items and cosmetics. When you’re done playing, sell your spaceship or character on a dedicated marketplace. If the game is popular and there’s demand, you could sell your assets for more than you paid.
+The main idea behind Web3 games is owning your assets. For example, you buy a spaceship or a virtual character in a Solana game and use it in-game. You earn experience, level up, and customize your character by equipping items and cosmetics. When you’re done playing, sell your spaceship or character on a dedicated marketplace. If the game is popular and there’s demand, you could sell your assets for more than you paid.
 
-Most games offered various tokens that you earned by playing, which could be exchanged for SOL or USDC with ease.
+Most games offered various tokens you earned by playing, which you could easily exchange for SOL or USDC.
 
 However, this also became a problem for the Web3 gaming space because many games focused only on the “earn” aspect rather than the “fun” needed to keep users engaged. Moreover, the constant release of new traditional games made it harder for Web3 games to compete.
 
@@ -732,18 +776,18 @@ However, this also became a problem for the Web3 gaming space because many games
   <figcaption>Star Atlas</figcaption>
 </figure>
 
-Some of the games that have been around for years and are still building include:
+Some of the games that have been around for years and are still being built include:
 
 - **[Stepn](https://www.stepn.com/).** A walk-to-earn game where you buy shoes with various features and walk in real life to earn tokens and rewards. You can exchange the tokens on a platform like Jupiter.
-- **[Aurory](https://aurory.io/).** A Pokemon-style game where your character walks around maps to fight monsters and find eggs, which then hatch into monsters. You level up your monsters and progress to new maps. You can sell both eggs and tokens for stablecoins.
-- **[Star Atlas](https://staratlas.com/).** An ambitious space MMO with two game modes: a browser-based strategy game and an Unreal Engine 5 third-person shooter/space-ship-piloting game. The game is still in development and is now building its own Solana copy, called Z.ink. The move to its own blockchain aims to keep transaction fees even lower and let players with fewer assets profit through in-game activities.
+- **[Aurory](https://aurory.io/).** A Pokémon-style game where your character walks around maps to fight monsters and find eggs, which then hatch into monsters. You level up your monsters and progress to new maps. You can sell both eggs and tokens for stablecoins.
+- **[Star Atlas](https://staratlas.com/).** An ambitious space MMO with two game modes: a browser-based strategy game and an Unreal Engine 5 third-person shooter/space-ship-piloting game. The game is still in development and is now building its own Solana copy, called Z.ink. Once Z.ink's mainnet launches sometime in 2027, Star Atlas will move there to keep transaction fees even lower and let players with fewer assets profit through in-game activities.
 - **Seeker games.** Solana has built its own mobile phone, called Seeker. Many Web3 games are available on the Solana dApp store, but not all of them are play-to-earn.
 
 <aside class="solana-guide-callout solana-guide-callout--neutral" aria-label="Browser and downloadable games" markdown="1">
 
 Some games are browser-based, while others require you to download and install them via Epic Games or Steam, like traditional games.
 
-Browser versions typically require you to connect your wallet to interact with in-game assets. Desktop clients either have no wallet connection or connect via your email. In the settings, you can often add your crypto wallet so you can sell your assets on marketplaces.
+Browser versions typically require you to connect your wallet to interact with in-game assets. Desktop clients either have no wallet connection or connect via your email. In the settings, you can often add your crypto wallet to sell your assets on marketplaces.
 
 </aside>
 
@@ -762,13 +806,13 @@ Since NFTs are tokenized on the blockchain, anyone can verify which wallet holds
   <figcaption>Tensor NFT marketplace</figcaption>
 </figure>
 
-Some cryptocurrencies, like Bitcoin, are mined. NFTs are minted. During the process, each NFT receives a unique mint address and metadata. The metadata records all information describing the NFT’s traits and properties, including the date it was minted and a link to the digital image, which is hosted outside the Solana blockchain.
+Some cryptocurrencies, like Bitcoin, are mined. NFTs are minted. During the process, each NFT receives a unique mint address and metadata. The metadata describes an asset, such as the NFT’s traits and properties, and may link to media hosted outside the Solana blockchain.
 
-You can send or trade NFTs like any other cryptocurrency. Select “Send” in your wallet, enter the recipient address on the Solana blockchain, and the NFT will be instantly transferred. For trading NFTs, you’ll have to visit dedicated platforms like [Tensor](https://www.tensor.trade/).
+You can send or trade NFTs like any other cryptocurrency. Select “Send” in your wallet, enter the recipient's Solana address, and the NFT will be transferred instantly. To trade NFTs, visit dedicated platforms like [Tensor](https://www.tensor.trade/).
 
 <aside class="solana-guide-callout" aria-label="Compressed NFTs" markdown="1">
 
-Most NFTs on the Solana blockchain these days are cNFTs. These are compressed NFTs and cost less to mint (~0.00001 SOL per cNFT) than traditional NFTs (~0.003 SOL). That’s because the data is compressed and stored off-chain using a Merkle tree with hashed leaf nodes, while only the root hash is kept on the blockchain.
+Many NFTs on the Solana blockchain these days are cNFTs (compressed NFTs) and cost less to mint (~0.00001 SOL per cNFT) than traditional NFTs (~0.003 SOL). That’s because the data is compressed and stored off-chain using a Merkle tree with hashed leaf nodes, while only the root hash is kept on the blockchain.
 
 Here’s how much minting 10,000 NFTs and cNFTs would cost:
 
@@ -790,19 +834,19 @@ In 2026, NFTs became ultra-popular for bringing real-world collectibles on-chain
 
 Collector Crypt has implemented a gacha game where users buy individual card packs from $25 to $5,000 and rip them open without knowing which card they’ll get. Users can instantly sell the card back to Collector Crypt at a discount, list it on the Collector Crypt marketplace, keep it, or withdraw it and have the physical card mailed to them.
 
-I [opened 9 packs, each worth $25, for my Collector Crypt review]({{ '/articles/collector-crypt-gacha-review/' | relative_url }}) and immediately sold them back to Collector Crypt. In total, I spent $225 and received $203.15, for a ~9% loss. While this is a small test, it matches the result of an on-chain data [run by Bitquery](https://bitquery.io/investigations/collector-crypt-jupiter-gacha).
+I [opened 9 packs, each worth $25, for my Collector Crypt review]({{ '/articles/collector-crypt-gacha-review/' | relative_url }}) and immediately sold them back to Collector Crypt via Jupiter Gacha. In total, I spent $225 and received $203.15, for a 9.71% loss. While this is a small test, it matches the result of on-chain data [run by Bitquery](https://bitquery.io/investigations/collector-crypt-jupiter-gacha).
 
 ### Risks of Solana games and NFTs
 
 As with all products and services on Solana, the main risk is that assets could lose value. This is typical during bull and bear cycles, when prices can fluctuate widely over a few years. For example, during the Web3 game and NFT mania in 2021 and 2022, investors bought assets worth thousands of dollars or more.
 
-Five years later, these assets have lost 90% of their value. Granted, some projects gave token airdrops to holders that cumulatively were worth more than the NFT value. However, most projects are down since their launch. No one knows whether this will change during the next bull run.
+Five years later, most of these assets have lost 90% of their value. Granted, some projects gave token airdrops to holders that cumulatively were worth more than the NFT value. However, most projects' tokens are down since their launch. No one knows whether this will change during the next bull run.
 
 Another risk is smart contract exploits. A hacker can steal funds or tokens from a project, and there’s nothing anyone can do. Some NFTs reserve “freeze” authority and can lock stolen NFTs, which could prevent some issues, but the risk still exists.
 
 ## How to cash out {#cash-out}
 
-The most common way to cash out is through a centralized exchange like Coinbase, Kraken, or Binance that supports the Solana network and allows withdrawals to your bank account.
+The most common way to cash out is through a centralized exchange like Coinbase, Kraken, or Binance that supports the Solana network and lets you withdraw to your bank account.
 
 Some exchanges may not support all Solana tokens, so you may want to convert your funds to SOL first or to a supported stablecoin like USDC.
 
@@ -817,9 +861,13 @@ This process varies slightly between exchanges, but in general, here’s how it 
 
 <aside class="solana-guide-callout solana-guide-callout--neutral" aria-label="Virtual cards" markdown="1">
 
-You’ll find several virtual cards on the Solana blockchain, which you can load with funds and spend like any other card. Typically, conversion fees apply, depending on which asset you use to spend, but it could be a useful off-ramp tool if you can’t cash out in another way.
+You’ll find several virtual cards on the Solana blockchain, which you can load with funds and spend like any other card. Conversion fees typically apply, depending on which asset you use to spend, but they can be a useful off-ramp if you can’t cash out another way.
 
-Kast is the most popular Solana card, but crypto wallets like Jupiter, Phantom, and Solflare offer their own Visa-branded cards.
+Examples of crypto-linked card products include KAST, Jupiter Spend, Phantom, and Solflare. Card funding, identity verification, supported countries, and fees vary by provider.
+
+Phantom's virtual debit card is currently available in the United States except New York. This is separate from the availability of its Cash account or other payment features. Solflare lists 46 supported countries and territories as of December 2026, excluding the United States. Jupiter Spend uses a dedicated card balance, with terms that depend on its card issuer.
+
+Always check the provider's eligibility and fee schedule for your country.
 
 </aside>
 
@@ -833,7 +881,7 @@ Keep records of purchase costs, rewards, swaps, fees, dates, transaction signatu
 
 The best way to learn Solana is to choose a wallet from an official source, protect your recovery phrase, fund it with a small test amount, and try a few activities to get familiar.
 
-Once you start getting a handle on how things work, you can participate in DeFi activities, play games, or take a chance in prediction markets.
+Once you get the hang of it, you can participate in DeFi activities, play games, or take a chance on prediction markets.
 
 To keep your funds safe, never share your recovery phrase with anyone and don’t accept suspicious links from anonymous users on social media.
 
@@ -841,11 +889,11 @@ To keep your funds safe, never share your recovery phrase with anyone and don’
 
 ### How do beginners start using Solana?
 
-Download a wallet such as Jupiter, Phantom, Solflare, or Backpack, and install it as a browser extension or a mobile app. Keep your recovery phrase on paper, not online. Load SOL into your wallet, and make a test transaction.
+Download a wallet like Jupiter, Phantom, Solflare, or Backpack, and install it as a browser extension or mobile app. Keep your recovery phrase on paper, not online. Load SOL into your wallet, and make a test transaction.
 
 ### How much SOL do I need to start?
 
-The amount of SOL you need to start on Solana depends on what you plan to do. Always keep a small amount of SOL to pay transaction fees and account rent.
+The amount depends on what you plan to do. A basic one-signature transaction costs 0.000005 SOL plus any priority fee, while creating a standard token account requires about 0.000754475 SOL as of December 24, 2026. A small balance such as 0.01 SOL can cover many ordinary transactions and a handful of standard account deposits, but complex activities may require more.
 
 ### Is Phantom the same as Solana?
 
@@ -857,11 +905,19 @@ No, confirmed blockchain transactions cannot be reversed. For that reason, doubl
 
 ### How long does a Solana transaction take?
 
-Solana transaction speed largely depends on network congestion at the time, but it’s generally fast and takes up to a few seconds.
+Solana targets 200 ms slots and roughly 150 ms finality under normal network conditions, meaning transactions typically take less than a second. However, your wallet, exchange, or app may take longer to display or process the transfer.
 
 ### Can I use a hardware wallet with Solana?
 
 Yes, most hardware wallets support the Solana blockchain.
+
+### Do I need SOL to send USDC on Solana?
+
+Normally, a transaction's fee payer needs SOL, even when the transferred asset is USDC. If the recipient does not have the appropriate token account, an account deposit may also apply. Some gasless wallet features pay the network fee on your behalf or recover the cost from another token.
+
+### Why was I charged when my Solana transaction failed?
+
+The blockchain charges its network fee for processing an executed transaction even when an instruction fails. The intended asset transfer may be reverted, but the transaction fee is still charged.
 
 ### What should I do if I exposed my recovery phrase?
 
