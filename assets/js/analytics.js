@@ -48,3 +48,40 @@ document.addEventListener('DOMContentLoaded', () => {
     );
   });
 });
+
+// Article scroll depth tracking
+document.addEventListener('DOMContentLoaded', () => {
+  const article = document.querySelector('.article-reading-body');
+
+  if (!article) return;
+
+  const milestones = [25, 50, 75, 90];
+  const recorded = new Set();
+
+  function trackScroll() {
+    if (typeof window.umami?.track !== 'function') return;
+
+    const rect = article.getBoundingClientRect();
+
+    if (rect.height <= 0) return;
+
+    const depth = Math.min(
+      100,
+      Math.max(0, (window.innerHeight - rect.top) / rect.height * 100)
+    );
+
+    milestones.forEach(percent => {
+      if (depth >= percent && !recorded.has(percent)) {
+        recorded.add(percent);
+
+        window.umami.track('article-scroll', {
+          depth: percent
+        });
+      }
+    });
+  }
+
+  window.addEventListener('scroll', trackScroll, {
+    passive: true
+  });
+});
