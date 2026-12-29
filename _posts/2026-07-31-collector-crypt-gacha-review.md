@@ -456,7 +456,7 @@ If you want to buy the CARDS token, here’s a step-by-step guide:
 
 This is the correct CARDS token address: CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp
 
-Check out <a href="https://jup.ag/?ref=exnjlv6tzivh" rel="sponsored nofollow">Jupiter swap</a>.
+Check out <a href="https://jup.ag/?ref=exnjlv6tzivh" rel="sponsored nofollow" data-affiliate="true">Jupiter swap</a>.
 
 *Affiliate disclosure: I may earn a commission if you sign up or use this platform through my link, at no additional cost to you. I recommend Jupiter because I use it daily and honestly believe it’s the best swap product on Solana.*
 
