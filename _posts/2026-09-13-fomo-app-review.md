@@ -370,7 +370,7 @@ This doesn’t seem to be an isolated case. I’ve seen several X users complain
 
 I can’t guarantee this is exactly what these X posts claim without seeing the transactions, but since I had similar results, I’m not overly skeptical.
 
-Using <a href="https://fomo.family/r/lyslam" rel="sponsored noopener">my referral code</a> lowers the standard spot fee from 0.50% to 0.45% (I may earn a referral fee).
+Using <a href="https://fomo.family/r/lyslam" rel="sponsored noopener" data-affiliate="true">my referral code</a> lowers the standard spot fee from 0.50% to 0.45% (I may earn a referral fee).
 
 ### Leaderboard problem
 
@@ -531,7 +531,7 @@ However, the app is highly addictive and may not suit everyone. Never deposit mo
 
 The Dune data also does not prove that only 5% to 6% of Fomo users made money. It shows that a small share of tagged Solana wallets had positive cash flow under one proxy methodology. Because that methodology does not reconstruct complete PnL and may not always identify the actual user behind a relayed transaction, I couldn’t verify the true user-profitability rate.
 
-Using <a href="https://fomo.family/r/lyslam" rel="sponsored noopener">my referral code</a> lowers the standard spot fee from 0.50% to 0.45% (I may earn a referral fee).
+Using <a href="https://fomo.family/r/lyslam" rel="sponsored noopener" data-affiliate="true">my referral code</a> lowers the standard spot fee from 0.50% to 0.45% (I may earn a referral fee).
 
 ## Frequently asked questions {#frequently-asked-questions}
 
