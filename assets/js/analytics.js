@@ -15,7 +15,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     let event = 'outbound-click';
 
-    if (matches(host, 'github.com')) {
+    if (link.hasAttribute('data-affiliate')) {
+  event = 'affiliate-click';
+} else if (matches(host, 'github.com')) {
       event = 'github-click';
     } else if (matches(host, 'linkedin.com')) {
       event = 'contact-linkedin';
