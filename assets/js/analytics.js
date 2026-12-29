@@ -85,3 +85,58 @@ document.addEventListener('DOMContentLoaded', () => {
     passive: true
   });
 });
+// Active article reading time
+document.addEventListener('DOMContentLoaded', () => {
+  const article = document.querySelector('.article-reading-body');
+
+  if (!article) return;
+
+  const milestones = [30, 60, 180, 300];
+  const recorded = new Set();
+
+  let activeSeconds = 0;
+  let lastActivity = performance.now();
+  let lastTick = performance.now();
+
+  function registerActivity() {
+    lastActivity = performance.now();
+  }
+
+  ['scroll', 'pointerdown', 'keydown', 'touchstart', 'focus']
+    .forEach(event => {
+      window.addEventListener(event, registerActivity, {
+        passive: true
+      });
+    });
+
+  setInterval(() => {
+    const now = performance.now();
+    const elapsed = Math.min((now - lastTick) / 1000, 2);
+    lastTick = now;
+
+    const rect = article.getBoundingClientRect();
+
+    const isActive =
+      !document.hidden &&
+      document.hasFocus() &&
+      now - lastActivity < 90000 &&
+      rect.bottom > 0 &&
+      rect.top < window.innerHeight;
+
+    if (!isActive) return;
+
+    activeSeconds += elapsed;
+
+    if (typeof window.umami?.track !== 'function') return;
+
+    milestones.forEach(seconds => {
+      if (activeSeconds >= seconds && !recorded.has(seconds)) {
+        recorded.add(seconds);
+
+        window.umami.track('article-reading-time', {
+          seconds: seconds
+        });
+      }
+    });
+  }, 1000);
+});
