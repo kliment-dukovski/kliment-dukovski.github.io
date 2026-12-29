@@ -67,7 +67,7 @@ Here’s a quick step-by-step guide for investors who have never used Solana:
 
 **Note:** always keep a small amount of SOL in your wallet to pay transaction fees (0.2 is more than enough).
 
-Check out <a href="https://jup.ag/?ref=exnjlv6tzivh" rel="sponsored nofollow">Jupiter swap</a>
+Check out <a href="https://jup.ag/?ref=exnjlv6tzivh" rel="sponsored nofollow" data-affiliate="true">Jupiter swap</a>
 
 *Affiliate disclosure: I may earn a commission if you sign up or use this platform through my link, at no additional cost to you. I recommend Jupiter because I use it daily and honestly believe it’s the best swap product on Solana.*
 
