@@ -1,111 +1,111 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-01T15:16:33Z",
+  "checked_at": "2027-01-02T13:58:50Z",
   "stonkfun": {
     "price": {
-      "value": 0.064381,
-      "display": "$0.0644",
+      "value": 0.059377,
+      "display": "$0.0594",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/stonk-3",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:42Z",
       "status": "ok"
     },
     "market_cap": {
-      "value": 48073563.18706892,
-      "display": "$48.07M",
+      "value": 44282903.624062024,
+      "display": "$44.28M",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/stonk-3",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:42Z",
       "status": "ok"
     },
     "revenue": {
-      "value": 1851964.0,
-      "display": "$1.85M",
+      "value": 1750106.0,
+      "display": "$1.75M",
       "source": "DefiLlama",
       "source_url": "https://defillama.com/protocol/stonkfun",
-      "as_of": "2027-01-01T00:00:00Z",
+      "as_of": "2027-01-02T00:00:00Z",
       "status": "ok",
       "scope": "Total tracked protocol revenue across products; includes activity beyond stock-paired memecoins"
     },
-    "price_display": "$0.0644",
-    "market_cap_display": "$48.07M",
-    "revenue_display": "$1.85M"
+    "price_display": "$0.0594",
+    "market_cap_display": "$44.28M",
+    "revenue_display": "$1.75M"
   },
   "pump": {
     "price": {
-      "value": 0.00375843,
-      "display": "$0.00375843",
+      "value": 0.003526,
+      "display": "$0.003526",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/pump-fun",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:42Z",
       "status": "ok"
     },
     "market_cap": {
-      "value": 1301865390.33395,
-      "display": "$1.30B",
+      "value": 1221309236.1413207,
+      "display": "$1.22B",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/pump-fun",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:42Z",
       "status": "ok"
     },
     "revenue": {
-      "value": 32152220.619999997,
-      "display": "$32.15M",
+      "value": 32278400.619999997,
+      "display": "$32.28M",
       "source": "DefiLlama",
       "source_url": "https://defillama.com/protocol/pump",
-      "as_of": "2027-01-01T00:00:00Z",
+      "as_of": "2027-01-02T00:00:00Z",
       "status": "ok",
       "scope": "Total tracked protocol revenue across products; includes activity beyond stock-paired memecoins"
     },
-    "price_display": "$0.00375843",
-    "market_cap_display": "$1.30B",
-    "revenue_display": "$32.15M"
+    "price_display": "$0.003526",
+    "market_cap_display": "$1.22B",
+    "revenue_display": "$32.28M"
   },
   "pons": {
     "price": {
-      "value": 0.117736,
-      "display": "$0.1177",
+      "value": 0.106004,
+      "display": "$0.1060",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/pons",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:42Z",
       "status": "ok"
     },
     "market_cap": {
-      "value": 78270100.74037121,
-      "display": "$78.27M",
+      "value": 70465297.67124848,
+      "display": "$70.47M",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/pons",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:42Z",
       "status": "ok"
     },
     "revenue": {
-      "value": 394708.0,
-      "display": "$394.71K",
+      "value": 388054.0,
+      "display": "$388.05K",
       "source": "DefiLlama",
       "source_url": "https://defillama.com/protocol/pons",
-      "as_of": "2027-01-01T15:16:33Z",
+      "as_of": "2027-01-02T13:58:50Z",
       "status": "ok",
       "scope": "Total tracked protocol revenue across products; includes activity beyond stock-paired memecoins"
     },
-    "price_display": "$0.1177",
-    "market_cap_display": "$78.27M",
-    "revenue_display": "$394.71K"
+    "price_display": "$0.1060",
+    "market_cap_display": "$70.47M",
+    "revenue_display": "$388.05K"
   },
   "backpack": {
     "price": {
-      "value": 0.651371,
-      "display": "$0.6514",
+      "value": 0.620652,
+      "display": "$0.6207",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/backpack",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:42Z",
       "status": "ok"
     },
     "market_cap": {
-      "value": 162855611.30393097,
-      "display": "$162.86M",
+      "value": 155161946.77321577,
+      "display": "$155.16M",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/backpack",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:42Z",
       "status": "ok"
     },
     "revenue": {
@@ -114,39 +114,39 @@
       "status": "unavailable",
       "reason": "A comparable public trailing 30-day protocol revenue figure is not available"
     },
-    "price_display": "$0.6514",
-    "market_cap_display": "$162.86M",
+    "price_display": "$0.6207",
+    "market_cap_display": "$155.16M",
     "revenue_display": "N/A"
   },
   "ondo": {
     "price": {
-      "value": 0.139227,
-      "display": "$0.1392",
+      "value": 0.127545,
+      "display": "$0.1275",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ondo-finance",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:42Z",
       "status": "ok"
     },
     "market_cap": {
-      "value": 676647234.3842517,
-      "display": "$676.65M",
+      "value": 619999884.3181467,
+      "display": "$620.00M",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/ondo-finance",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:42Z",
       "status": "ok"
     },
     "revenue": {
-      "value": 105637.0,
-      "display": "$105.64K",
+      "value": 107762.0,
+      "display": "$107.76K",
       "source": "DefiLlama",
       "source_url": "https://defillama.com/protocol/ondo-finance",
-      "as_of": "2027-01-01T15:16:33Z",
+      "as_of": "2027-01-02T13:58:50Z",
       "status": "ok",
       "scope": "Ondo Yield Assets tracked by DefiLlama; not total Ondo company revenue or all stock-tokenization revenue"
     },
-    "price_display": "$0.1392",
-    "market_cap_display": "$676.65M",
-    "revenue_display": "$105.64K"
+    "price_display": "$0.1275",
+    "market_cap_display": "$620.00M",
+    "revenue_display": "$107.76K"
   },
   "coinbase": {
     "revenue": {
@@ -208,123 +208,123 @@
   },
   "raydium": {
     "price": {
-      "value": 1.27,
-      "display": "$1.27",
+      "value": 1.19,
+      "display": "$1.19",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/raydium",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:42Z",
       "status": "ok"
     },
     "market_cap": {
-      "value": 343442940.0947714,
-      "display": "$343.44M",
+      "value": 322615685.40812993,
+      "display": "$322.62M",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/raydium",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:42Z",
       "status": "ok"
     },
     "revenue": {
-      "value": 1152555.0,
-      "display": "$1.15M",
+      "value": 1109662.0,
+      "display": "$1.11M",
       "source": "DefiLlama",
       "source_url": "https://defillama.com/protocol/raydium",
-      "as_of": "2027-01-01T15:16:33Z",
+      "as_of": "2027-01-02T13:58:50Z",
       "status": "ok",
       "scope": "Total tracked protocol revenue across products; includes activity beyond stock-paired memecoins"
     },
-    "price_display": "$1.27",
-    "market_cap_display": "$343.44M",
-    "revenue_display": "$1.15M"
+    "price_display": "$1.19",
+    "market_cap_display": "$322.62M",
+    "revenue_display": "$1.11M"
   },
   "meteora": {
     "price": {
-      "value": 0.169193,
-      "display": "$0.1692",
+      "value": 0.158873,
+      "display": "$0.1589",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/meteora",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:20Z",
       "status": "ok"
     },
     "market_cap": {
-      "value": 98023185.64839248,
-      "display": "$98.02M",
+      "value": 91997779.92034806,
+      "display": "$92.00M",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/meteora",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:20Z",
       "status": "ok"
     },
     "revenue": {
-      "value": 1403521.0,
-      "display": "$1.40M",
+      "value": 1378566.0,
+      "display": "$1.38M",
       "source": "DefiLlama",
       "source_url": "https://defillama.com/protocol/meteora",
-      "as_of": "2027-01-01T15:16:33Z",
+      "as_of": "2027-01-02T13:58:50Z",
       "status": "ok",
       "scope": "Total tracked protocol revenue across products; includes activity beyond stock-paired memecoins"
     },
-    "price_display": "$0.1692",
-    "market_cap_display": "$98.02M",
-    "revenue_display": "$1.40M"
+    "price_display": "$0.1589",
+    "market_cap_display": "$92.00M",
+    "revenue_display": "$1.38M"
   },
   "orca": {
     "price": {
-      "value": 1.013,
-      "display": "$1.01",
+      "value": 0.924882,
+      "display": "$0.9249",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/orca",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:42Z",
       "status": "ok"
     },
     "market_cap": {
-      "value": 61607455.57143223,
-      "display": "$61.61M",
+      "value": 56241982.234930255,
+      "display": "$56.24M",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/orca",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:42Z",
       "status": "ok"
     },
     "revenue": {
-      "value": 618000.0,
-      "display": "$618.00K",
+      "value": 612726.0,
+      "display": "$612.73K",
       "source": "DefiLlama",
       "source_url": "https://defillama.com/protocol/orca",
-      "as_of": "2027-01-01T15:16:33Z",
+      "as_of": "2027-01-02T13:58:50Z",
       "status": "ok",
       "scope": "Total tracked protocol revenue across products; includes activity beyond stock-paired memecoins"
     },
-    "price_display": "$1.01",
-    "market_cap_display": "$61.61M",
-    "revenue_display": "$618.00K"
+    "price_display": "$0.9249",
+    "market_cap_display": "$56.24M",
+    "revenue_display": "$612.73K"
   },
   "jupiter": {
     "price": {
-      "value": 0.197087,
-      "display": "$0.1971",
+      "value": 0.179961,
+      "display": "$0.1800",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/jupiter-exchange-solana",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:20Z",
       "status": "ok"
     },
     "market_cap": {
-      "value": 669970082.6858463,
-      "display": "$669.97M",
+      "value": 612196067.9459947,
+      "display": "$612.20M",
       "source": "CoinGecko",
       "source_url": "https://www.coingecko.com/en/coins/jupiter-exchange-solana",
-      "as_of": "2027-01-01T15:16:31Z",
+      "as_of": "2027-01-02T13:58:20Z",
       "status": "ok"
     },
     "revenue": {
-      "value": 6278991.340000002,
-      "display": "$6.28M",
+      "value": 6206089.340000002,
+      "display": "$6.21M",
       "source": "DefiLlama",
       "source_url": "https://defillama.com/protocol/jupiter",
-      "as_of": "2027-01-01T00:00:00Z",
+      "as_of": "2027-01-02T00:00:00Z",
       "status": "ok",
       "scope": "Total tracked protocol revenue across products; includes activity beyond stock-paired memecoins"
     },
-    "price_display": "$0.1971",
-    "market_cap_display": "$669.97M",
-    "revenue_display": "$6.28M"
+    "price_display": "$0.1800",
+    "market_cap_display": "$612.20M",
+    "revenue_display": "$6.21M"
   },
-  "last_changed_at": "2027-01-01"
+  "last_changed_at": "2027-01-02"
 }
